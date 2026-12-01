@@ -180,8 +180,16 @@ def sorties():
         sys.exit("Aucune sortie trouvée : la recherche Steam a sans doute changé")
 
 
+def test():
+    for nom in ("RimWorld", "Probably Stolen", "Blacksmith Master"):
+        print(nom, twitch_jeu(nom))
+    print("chaine", get("https://twitchtracker.com/api/channels/summary/jimmynovaaa"))
+
+
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "sorties"
+    if mode == "test":
+        test()
     if mode in ("mensuel", "tout"):
         mensuel()
     if mode in ("sorties", "tout", "mensuel"):

@@ -10,7 +10,7 @@ on:
         description: "mensuel (tout) ou sorties"
         default: sorties
         type: choice
-        options: [sorties, mensuel]
+        options: [sorties, mensuel, test]
 
 permissions:
   contents: write
