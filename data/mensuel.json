@@ -1,0 +1,4260 @@
+{
+ "date": "2026-12-01",
+ "chaine": {
+  "rank": 39846,
+  "minutes_streamed": 7824,
+  "avg_viewers": 33,
+  "max_viewers": 61,
+  "hours_watched": 4306,
+  "followers": 18,
+  "followers_total": 3851
+ },
+ "suivis": {
+  "RimWorld": {
+   "avg_viewers": 1077,
+   "avg_channels": 35,
+   "rank": 146
+  },
+  "Timberborn": {
+   "avg_viewers": 58,
+   "avg_channels": 4,
+   "rank": 927
+  },
+  "Going Medieval": {
+   "avg_viewers": 91,
+   "avg_channels": 2,
+   "rank": 861
+  },
+  "Space Haven": {
+   "avg_viewers": 6,
+   "avg_channels": 1,
+   "rank": 5154
+  },
+  "Oxygen Not Included": {
+   "avg_viewers": 91,
+   "avg_channels": 10,
+   "rank": 648
+  },
+  "Against the Storm": {
+   "avg_viewers": 37,
+   "avg_channels": 2,
+   "rank": 1427
+  },
+  "Frostpunk 2": {
+   "avg_viewers": 35,
+   "avg_channels": 2,
+   "rank": 1701
+  },
+  "Manor Lords": {
+   "avg_viewers": 14,
+   "avg_channels": 4,
+   "rank": 1783
+  },
+  "Dwarf Fortress": {
+   "avg_viewers": 56,
+   "avg_channels": 4,
+   "rank": 907
+  },
+  "Factorio": {
+   "avg_viewers": 370,
+   "avg_channels": 25,
+   "rank": 282
+  },
+  "Project Zomboid": {
+   "avg_viewers": 2116,
+   "avg_channels": 111,
+   "rank": 96
+  },
+  "Kenshi": {
+   "avg_viewers": 56,
+   "avg_channels": 7,
+   "rank": 854
+  },
+  "Planet Zoo 2": {
+   "avg_viewers": 529,
+   "avg_channels": 17,
+   "rank": 236
+  },
+  "Two Point Museum": {
+   "avg_viewers": 22,
+   "avg_channels": 2,
+   "rank": 1741
+  },
+  "Schedule I": {
+   "avg_viewers": 172,
+   "avg_channels": 22,
+   "rank": 443
+  },
+  "Ball x Pit": {
+   "avg_viewers": 60,
+   "avg_channels": 5,
+   "rank": 869
+  },
+  "9 Kings": {
+   "avg_viewers": 591,
+   "avg_channels": 3,
+   "rank": 237
+  },
+  "Brotato": {
+   "avg_viewers": 448,
+   "avg_channels": 7,
+   "rank": 271
+  },
+  "Megabonk": {
+   "avg_viewers": 82,
+   "avg_channels": 5,
+   "rank": 739
+  },
+  "Mewgenics": {
+   "avg_viewers": 55,
+   "avg_channels": 8,
+   "rank": 850
+  },
+  "Slay the Spire II": {
+   "avg_viewers": 2509,
+   "avg_channels": 78,
+   "rank": 87
+  },
+  "Balatro": {
+   "avg_viewers": 281,
+   "avg_channels": 16,
+   "rank": 340
+  },
+  "Hades II": {
+   "avg_viewers": 74,
+   "avg_channels": 10,
+   "rank": 726
+  },
+  "Cult of the Lamb": {
+   "avg_viewers": 228,
+   "avg_channels": 25,
+   "rank": 368
+  },
+  "PEAK": {
+   "avg_viewers": 844,
+   "avg_channels": 119,
+   "rank": 154
+  },
+  "Hull Rupture": {
+   "avg_viewers": 11,
+   "avg_channels": 1,
+   "rank": 3835
+  },
+  "Ratatan": {
+   "avg_viewers": 19,
+   "avg_channels": 1,
+   "rank": 3022
+  },
+  "Dice Have No Eyes": {
+   "avg_viewers": 36,
+   "avg_channels": 1,
+   "rank": 3122
+  },
+  "Vampire Survivors": {
+   "avg_viewers": 17,
+   "avg_channels": 5,
+   "rank": 1584
+  },
+  "Deep Rock Galactic: Survivor": {
+   "avg_viewers": 21,
+   "avg_channels": 4,
+   "rank": 1547
+  },
+  "Hollow Knight: Silksong": {
+   "avg_viewers": 1120,
+   "avg_channels": 82,
+   "rank": 138
+  },
+  "Satisfactory": {
+   "avg_viewers": 622,
+   "avg_channels": 48,
+   "rank": 200
+  },
+  "Stardew Valley": {
+   "avg_viewers": 630,
+   "avg_channels": 84,
+   "rank": 188
+  },
+  "Minecraft": {
+   "avg_viewers": 26165,
+   "avg_channels": 2135,
+   "rank": 11
+  },
+  "Hytale": {
+   "avg_viewers": 151,
+   "avg_channels": 7,
+   "rank": 535
+  },
+  "Escape from Duckov": {
+   "avg_viewers": 44,
+   "avg_channels": 3,
+   "rank": 1153
+  },
+  "Necesse": {
+   "avg_viewers": 9,
+   "avg_channels": 2,
+   "rank": 3078
+  },
+  "Core Keeper": {
+   "avg_viewers": 84,
+   "avg_channels": 12,
+   "rank": 663
+  },
+  "Songs of Syx": {
+   "avg_viewers": 28,
+   "avg_channels": 1,
+   "rank": 1899
+  },
+  "GeoGuessr": {
+   "avg_viewers": 1895,
+   "avg_channels": 23,
+   "rank": 106
+  },
+  "Monster Train 2": {
+   "avg_viewers": 53,
+   "avg_channels": 4,
+   "rank": 968
+  },
+  "Warhammer Survivors": {
+   "avg_viewers": 119,
+   "avg_channels": 11,
+   "rank": 575
+  },
+  "Below the Stone": {
+   "avg_viewers": 24,
+   "avg_channels": 1,
+   "rank": 3645
+  },
+  "Wall World Strategy": {
+   "avg_viewers": 31,
+   "avg_channels": 1,
+   "rank": 2269
+  },
+  "Dark Rail": {
+   "avg_viewers": 10,
+   "avg_channels": 1,
+   "rank": 4562
+  },
+  "Blacksmith Master": {
+   "avg_viewers": 16,
+   "avg_channels": 2,
+   "rank": 2174
+  },
+  "Farthest Frontier": {
+   "avg_viewers": 12,
+   "avg_channels": 1,
+   "rank": 3439
+  },
+  "Moon Sweepers": {
+   "avg_viewers": 1004,
+   "avg_channels": 61,
+   "rank": 147
+  },
+  "Noble Fates": {
+   "avg_viewers": 15,
+   "avg_channels": 1,
+   "rank": 2826
+  },
+  "Malignus": {
+   "avg_viewers": 81,
+   "avg_channels": 2,
+   "rank": 1099
+  },
+  "Pax Autocratica": {
+   "avg_viewers": 2,
+   "avg_channels": 1,
+   "rank": 8342
+  },
+  "Wild West Pioneers": {
+   "avg_viewers": 13,
+   "avg_channels": 1,
+   "rank": 6050
+  },
+  "Foundation": {
+   "avg_viewers": 126,
+   "avg_channels": 2,
+   "rank": 866
+  },
+  "ASKA": {
+   "avg_viewers": 35,
+   "avg_channels": 3,
+   "rank": 1241
+  },
+  "Soulmask": {
+   "avg_viewers": 15,
+   "avg_channels": 3,
+   "rank": 1977
+  },
+  "The Universim": {
+   "avg_viewers": 11,
+   "avg_channels": 1,
+   "rank": 3633
+  },
+  "Transport Fever 3": {
+   "avg_viewers": 239,
+   "avg_channels": 8,
+   "rank": 390
+  },
+  "Anno 117: Pax Romana": {
+   "avg_viewers": 152,
+   "avg_channels": 6,
+   "rank": 546
+  },
+  "How They Built the Pyramids": {
+   "avg_viewers": 1389,
+   "avg_channels": 11,
+   "rank": 131
+  },
+  "Lightyear Frontier": {
+   "avg_viewers": 66,
+   "avg_channels": 7,
+   "rank": 801
+  },
+  "Main Sequence": {
+   "avg_viewers": 35,
+   "avg_channels": 4,
+   "rank": 1214
+  },
+  "Planet Crafter": {
+   "avg_viewers": 4,
+   "avg_channels": 1,
+   "rank": 6347
+  },
+  "Graveyard Keeper II": {
+   "avg_viewers": 57,
+   "avg_channels": 7,
+   "rank": 847
+  },
+  "Sovereign Tower": {
+   "avg_viewers": 40,
+   "avg_channels": 2,
+   "rank": 1397
+  },
+  "Dressmaker": {
+   "avg_viewers": 34,
+   "avg_channels": 3,
+   "rank": 1449
+  },
+  "Ski-E-O! Ski Resort Tycoon": {
+   "avg_viewers": 11,
+   "avg_channels": 1,
+   "rank": 3197
+  },
+  "Trafficity": {
+   "avg_viewers": 3,
+   "avg_channels": 1,
+   "rank": 10523
+  },
+  "Thronefall": {
+   "avg_viewers": 5,
+   "avg_channels": 2,
+   "rank": 3016
+  },
+  "Planet Coaster 2": {
+   "avg_viewers": 11,
+   "avg_channels": 3,
+   "rank": 2323
+  },
+  "Cities: Skylines II": {
+   "avg_viewers": 35,
+   "avg_channels": 5,
+   "rank": 1151
+  },
+  "Crusader Kings III": {
+   "avg_viewers": 198,
+   "avg_channels": 13,
+   "rank": 427
+  },
+  "Stellaris": {
+   "avg_viewers": 180,
+   "avg_channels": 9,
+   "rank": 461
+  },
+  "Here Comes the Horde": {
+   "avg_viewers": 214,
+   "avg_channels": 2,
+   "rank": 491
+  },
+  "Chop Chop Inc.": {
+   "avg_viewers": 26,
+   "avg_channels": 2,
+   "rank": 2191
+  },
+  "Mycelarium": {
+   "avg_viewers": 11,
+   "avg_channels": 1,
+   "rank": 4076
+  },
+  "The Farmer Was Replaced": {
+   "avg_viewers": 13,
+   "avg_channels": 1,
+   "rank": 3328
+  },
+  "Shipping Store Simulator 2037": {
+   "avg_viewers": 103,
+   "avg_channels": 2,
+   "rank": 1240
+  },
+  "Zombies Aren't Real": {
+   "avg_viewers": 532,
+   "avg_channels": 6,
+   "rank": 242
+  },
+  "Milki Delivery": {
+   "avg_viewers": 117,
+   "avg_channels": 4,
+   "rank": 617
+  },
+  "The Last Gas Station": {
+   "avg_viewers": 45,
+   "avg_channels": 2,
+   "rank": 1209
+  },
+  "Probably Stolen": {
+   "avg_viewers": 1562,
+   "avg_channels": 44,
+   "rank": 115
+  },
+  "Paralives": {
+   "avg_viewers": 238,
+   "avg_channels": 2,
+   "rank": 581
+  },
+  "Tiny Glade": {
+   "avg_viewers": 29,
+   "avg_channels": 1,
+   "rank": 2306
+  },
+  "Solarpunk": {
+   "avg_viewers": 16,
+   "avg_channels": 2,
+   "rank": 2185
+  },
+  "Fields of Mistria": {
+   "avg_viewers": 130,
+   "avg_channels": 12,
+   "rank": 554
+  },
+  "Coral Island": {
+   "avg_viewers": 38,
+   "avg_channels": 6,
+   "rank": 1077
+  },
+  "Enshrouded": {
+   "avg_viewers": 1409,
+   "avg_channels": 120,
+   "rank": 116
+  },
+  "Subnautica 2": {
+   "avg_viewers": 387,
+   "avg_channels": 19,
+   "rank": 280
+  },
+  "Palworld": {
+   "avg_viewers": 231,
+   "avg_channels": 55,
+   "rank": 329
+  },
+  "Sons of the Forest": {
+   "avg_viewers": 160,
+   "avg_channels": 21,
+   "rank": 459
+  },
+  "Raft": {
+   "avg_viewers": 229,
+   "avg_channels": 16,
+   "rank": 385
+  },
+  "ROB RUN": {
+   "avg_viewers": 38474,
+   "avg_channels": 940,
+   "rank": 9
+  },
+  "Lord of Undead": {
+   "avg_viewers": 25,
+   "avg_channels": 2,
+   "rank": 1767
+  },
+  "BitCraft Online": {
+   "avg_viewers": 128,
+   "avg_channels": 10,
+   "rank": 562
+  },
+  "Blue Prince": {
+   "avg_viewers": 162,
+   "avg_channels": 11,
+   "rank": 479
+  },
+  "Deep Rock Galactic: Rogue Core": {
+   "avg_viewers": 20,
+   "avg_channels": 5,
+   "rank": 1467
+  },
+  "Dungeonbound": {
+   "avg_viewers": 319,
+   "avg_channels": 7,
+   "rank": 333
+  },
+  "KORRIDOR": {
+   "avg_viewers": 447,
+   "avg_channels": 5,
+   "rank": 276
+  },
+  "Slotbound": {
+   "avg_viewers": 250,
+   "avg_channels": 3,
+   "rank": 401
+  },
+  "Trust Your Gut": {
+   "avg_viewers": 165,
+   "avg_channels": 2,
+   "rank": 597
+  },
+  "Go Next!": {
+   "avg_viewers": 14,
+   "avg_channels": 2,
+   "rank": 2507
+  },
+  "Dwarves: Glory, Death and Loot": {
+   "avg_viewers": 6,
+   "avg_channels": 1,
+   "rank": 9145
+  },
+  "Shape of Dreams": {
+   "avg_viewers": 23,
+   "avg_channels": 5,
+   "rank": 1389
+  },
+  "Mechabellum": {
+   "avg_viewers": 145,
+   "avg_channels": 5,
+   "rank": 549
+  },
+  "Dawn of Defense": {
+   "avg_viewers": 173,
+   "avg_channels": 1,
+   "rank": 834
+  },
+  "For The King II": {
+   "avg_viewers": 31,
+   "avg_channels": 6,
+   "rank": 1185
+  },
+  "R.E.P.O.": {
+   "avg_viewers": 1761,
+   "avg_channels": 177,
+   "rank": 100
+  },
+  "Dice Hoarder": {
+   "avg_viewers": 223,
+   "avg_channels": 13,
+   "rank": 395
+  },
+  "Never Sort By Color": {
+   "avg_viewers": 26,
+   "avg_channels": 2,
+   "rank": 1667
+  },
+  "We Were Here Tomorrow": {
+   "avg_viewers": 73,
+   "avg_channels": 8,
+   "rank": 773
+  },
+  "Can 'Em All": {
+   "avg_viewers": 608,
+   "avg_channels": 9,
+   "rank": 220
+  },
+  "Euro Truck Simulator 2": {
+   "avg_viewers": 910,
+   "avg_channels": 107,
+   "rank": 148
+  },
+  "Farming Simulator 25": {
+   "avg_viewers": 858,
+   "avg_channels": 81,
+   "rank": 162
+  },
+  "Lethal Company": {
+   "avg_viewers": 539,
+   "avg_channels": 29,
+   "rank": 229
+  },
+  "The Sims 4": {
+   "avg_viewers": 632,
+   "avg_channels": 58,
+   "rank": 195
+  },
+  "Disney Dreamlight Valley": {
+   "avg_viewers": 1320,
+   "avg_channels": 71,
+   "rank": 125
+  },
+  "Valheim": {
+   "avg_viewers": 1328,
+   "avg_channels": 140,
+   "rank": 120
+  },
+  "Terraria": {
+   "avg_viewers": 461,
+   "avg_channels": 55,
+   "rank": 235
+  },
+  "Don't Starve Together": {
+   "avg_viewers": 128,
+   "avg_channels": 18,
+   "rank": 530
+  },
+  "Kingdom Two Crowns": {
+   "avg_viewers": 44,
+   "avg_channels": 3,
+   "rank": 1101
+  },
+  "Frostpunk": {
+   "avg_viewers": 27,
+   "avg_channels": 3,
+   "rank": 1489
+  },
+  "Prison Architect": {
+   "avg_viewers": 8,
+   "avg_channels": 1,
+   "rank": 4736
+  },
+  "Banished": {
+   "avg_viewers": 14,
+   "avg_channels": 1,
+   "rank": 3604
+  },
+  "Wand & Order: Tidy up the magic shop!": {
+   "avg_viewers": 23,
+   "avg_channels": 2,
+   "rank": 1747
+  },
+  "CRACK": {
+   "avg_viewers": 45,
+   "avg_channels": 2,
+   "rank": 1465
+  },
+  "Highways & Co.": {
+   "avg_viewers": 9,
+   "avg_channels": 1,
+   "rank": 5600
+  },
+  "Russian Fishing 4": {
+   "avg_viewers": 434,
+   "avg_channels": 39,
+   "rank": 253
+  },
+  "theHunter: Call of the Wild": {
+   "avg_viewers": 146,
+   "avg_channels": 45,
+   "rank": 408
+  },
+  "Horses of Hoofprint Bay": {
+   "avg_viewers": 9,
+   "avg_channels": 1,
+   "rank": 3731
+  },
+  "Find The Needle": {
+   "avg_viewers": 133,
+   "avg_channels": 9,
+   "rank": 556
+  },
+  "Potato Please": {
+   "avg_viewers": 657,
+   "avg_channels": 15,
+   "rank": 204
+  },
+  "Loftia": {
+   "avg_viewers": 310,
+   "avg_channels": 16,
+   "rank": 326
+  },
+  "Brick by Brick: Tidy Up the Small Town!": {
+   "avg_viewers": 122,
+   "avg_channels": 6,
+   "rank": 594
+  },
+  "We March as One": {
+   "avg_viewers": 2393,
+   "avg_channels": 1,
+   "rank": 457
+  },
+  "Farm & Feast": {
+   "avg_viewers": 29,
+   "avg_channels": 2,
+   "rank": 1470
+  },
+  "Spirit Crossing": {
+   "avg_viewers": 23,
+   "avg_channels": 2,
+   "rank": 1860
+  },
+  "Incremental Traffic": {
+   "avg_viewers": 7,
+   "avg_channels": 1,
+   "rank": 6870
+  },
+  "The Witch's Bakery": {
+   "avg_viewers": 51,
+   "avg_channels": 3,
+   "rank": 1071
+  },
+  "DREADMOOR": {
+   "avg_viewers": 327,
+   "avg_channels": 12,
+   "rank": 322
+  },
+  "System Arrival": {
+   "avg_viewers": 5,
+   "avg_channels": 1,
+   "rank": 8258
+  },
+  "Rip It! Card Collector": {
+   "avg_viewers": 12,
+   "avg_channels": 1,
+   "rank": 3205
+  },
+  "Message From Aliens": {
+   "avg_viewers": 5,
+   "avg_channels": 1,
+   "rank": 5062
+  },
+  "GRAVHOUNDS": {
+   "avg_viewers": 26,
+   "avg_channels": 3,
+   "rank": 1517
+  },
+  "Theos: Cities Of Myth": {
+   "avg_viewers": 76,
+   "avg_channels": 1,
+   "rank": 2993
+  },
+  "Annihilated": {
+   "avg_viewers": 37,
+   "avg_channels": 3,
+   "rank": 1205
+  },
+  "Geoplanetical": {
+   "avg_viewers": 3,
+   "avg_channels": 1,
+   "rank": 15677
+  },
+  "Pionero Capital": {
+   "avg_viewers": 4,
+   "avg_channels": 1,
+   "rank": 5583
+  },
+  "Chained Beasts": {
+   "avg_viewers": 16,
+   "avg_channels": 3,
+   "rank": 1896
+  },
+  "Nomad Drive": {
+   "avg_viewers": 42,
+   "avg_channels": 3,
+   "rank": 1187
+  },
+  "Rocket Scrapyard": {
+   "avg_viewers": 46,
+   "avg_channels": 1,
+   "rank": 1413
+  },
+  "Sol One": {
+   "avg_viewers": 5,
+   "avg_channels": 1,
+   "rank": 6418
+  },
+  "Heartopia": {
+   "avg_viewers": 78,
+   "avg_channels": 11,
+   "rank": 701
+  },
+  "Order of the Sinking Star": {
+   "avg_viewers": 109,
+   "avg_channels": 7,
+   "rank": 613
+  },
+  "One Million Coins": {
+   "avg_viewers": 118,
+   "avg_channels": 2,
+   "rank": 700
+  },
+  "Agromatic": null,
+  "Drawquarium": {
+   "avg_viewers": 70,
+   "avg_channels": 3,
+   "rank": 955
+  },
+  "PAO PAO": {
+   "avg_viewers": 58,
+   "avg_channels": 3,
+   "rank": 1122
+  },
+  "Casualties: Unknown": {
+   "avg_viewers": 212,
+   "avg_channels": 16,
+   "rank": 399
+  },
+  "Cozy Game Restoration": {
+   "avg_viewers": 41,
+   "avg_channels": 2,
+   "rank": 1243
+  },
+  "REKA": {
+   "avg_viewers": 31,
+   "avg_channels": 4,
+   "rank": 1300
+  },
+  "SULFUR": {
+   "avg_viewers": 164,
+   "avg_channels": 5,
+   "rank": 504
+  },
+  "Invokyr": {
+   "avg_viewers": 344,
+   "avg_channels": 17,
+   "rank": 300
+  },
+  "Beekeeper Simulator": {
+   "avg_viewers": 9,
+   "avg_channels": 1,
+   "rank": 5816
+  },
+  "County of Fortune": {
+   "avg_viewers": 20,
+   "avg_channels": 1,
+   "rank": 3119
+  },
+  "Code Market": {
+   "avg_viewers": 1,
+   "avg_channels": 1,
+   "rank": 14981
+  },
+  "Wizdom Academy": {
+   "avg_viewers": 33,
+   "avg_channels": 1,
+   "rank": 2849
+  },
+  "Farmer's Diary": {
+   "avg_viewers": 41,
+   "avg_channels": 4,
+   "rank": 1487
+  },
+  "A Thousand Cloys": {
+   "avg_viewers": 28,
+   "avg_channels": 1,
+   "rank": 2303
+  },
+  "MeowFactory": {
+   "avg_viewers": 155,
+   "avg_channels": 3,
+   "rank": 824
+  },
+  "Rekindled": {
+   "avg_viewers": 42,
+   "avg_channels": 4,
+   "rank": 1116
+  },
+  "Internet Cafe 98": {
+   "avg_viewers": 12,
+   "avg_channels": 1,
+   "rank": 3601
+  },
+  "Reshine": {
+   "avg_viewers": 459,
+   "avg_channels": 14,
+   "rank": 332
+  },
+  "PC Store Together": {
+   "avg_viewers": 75,
+   "avg_channels": 10,
+   "rank": 737
+  },
+  "Piece and Quiet: A Stained Glass Restoration": {
+   "avg_viewers": 57,
+   "avg_channels": 2,
+   "rank": 2010
+  },
+  "HOOD": {
+   "avg_viewers": 7,
+   "avg_channels": 1,
+   "rank": 6068
+  },
+  "Witchkeeping": {
+   "avg_viewers": 13,
+   "avg_channels": 1,
+   "rank": 3858
+  },
+  "Round and Round Inc.": {
+   "avg_viewers": 32,
+   "avg_channels": 1,
+   "rank": 4931
+  },
+  "SHRED A BILLION": {
+   "avg_viewers": 1432,
+   "avg_channels": 16,
+   "rank": 127
+  },
+  "No Asteroids": {
+   "avg_viewers": 3639,
+   "avg_channels": 46,
+   "rank": 67
+  }
+ },
+ "candidats": {
+  "ARC Raiders": {
+   "avg_viewers": 7159,
+   "avg_channels": 560,
+   "rank": 35
+  },
+  "ARK: Survival Ascended": {
+   "avg_viewers": 711,
+   "avg_channels": 75,
+   "rank": 180
+  },
+  "ARK: Survival Evolved": {
+   "avg_viewers": 111,
+   "avg_channels": 34,
+   "rank": 493
+  },
+  "Age of Empires II: DE – The Last Chieftains": null,
+  "Age of Empires II: Definitive Edition": {
+   "avg_viewers": 0,
+   "avg_channels": 1,
+   "rank": 26752
+  },
+  "Age of Empires III: Definitive Edition": null,
+  "Age of Empires IV: Anniversary Edition": null,
+  "Age of Mythology: Retold": null,
+  "Amberfall: Village Defense": null,
+  "American Truck Simulator": {
+   "avg_viewers": 484,
+   "avg_channels": 31,
+   "rank": 240
+  },
+  "Anno 1800": {
+   "avg_viewers": 13,
+   "avg_channels": 2,
+   "rank": 2164
+  },
+  "Apex Legends™": null,
+  "Arena Breakout: Infinite": {
+   "avg_viewers": 3142,
+   "avg_channels": 170,
+   "rank": 70
+  },
+  "Arkheron": {
+   "avg_viewers": 1767,
+   "avg_channels": 23,
+   "rank": 150
+  },
+  "Arknights: Endfield": {
+   "avg_viewers": 1319,
+   "avg_channels": 83,
+   "rank": 124
+  },
+  "BALL PICKER - Clean Up the Golf Yard": {
+   "avg_viewers": 327,
+   "avg_channels": 2,
+   "rank": 411
+  },
+  "BALL x PIT": {
+   "avg_viewers": 60,
+   "avg_channels": 5,
+   "rank": 869
+  },
+  "Battlefield™ 6": null,
+  "Beastro": {
+   "avg_viewers": 11,
+   "avg_channels": 1,
+   "rank": 4920
+  },
+  "Berry Bury Berry": {
+   "avg_viewers": 95,
+   "avg_channels": 3,
+   "rank": 771
+  },
+  "Black Desert": {
+   "avg_viewers": 4261,
+   "avg_channels": 125,
+   "rank": 55
+  },
+  "Bodycam": {
+   "avg_viewers": 270,
+   "avg_channels": 19,
+   "rank": 343
+  },
+  "CRYMELIGHT": {
+   "avg_viewers": 2,
+   "avg_channels": 1,
+   "rank": 8849
+  },
+  "Call of Duty®: Black Ops II": null,
+  "Call of Duty®: Black Ops III": null,
+  "Call of Duty®: Warzone™": null,
+  "Cat Mail Co.": {
+   "avg_viewers": 76,
+   "avg_channels": 4,
+   "rank": 795
+  },
+  "Cities: Skylines": {
+   "avg_viewers": 130,
+   "avg_channels": 5,
+   "rank": 583
+  },
+  "Clear the Snow": {
+   "avg_viewers": 3,
+   "avg_channels": 2,
+   "rank": 12782
+  },
+  "Clive Barker's Hellraiser: Revival": {
+   "avg_viewers": 212,
+   "avg_channels": 19,
+   "rank": 394
+  },
+  "Conan Exiles Enhanced": null,
+  "Construction Simulator": {
+   "avg_viewers": 13,
+   "avg_channels": 4,
+   "rank": 1862
+  },
+  "Corsair Cove": {
+   "avg_viewers": 38,
+   "avg_channels": 1,
+   "rank": 1486
+  },
+  "Cursed Words: The Word Game That Isn't": null,
+  "DAVE THE DIVER": {
+   "avg_viewers": 52,
+   "avg_channels": 5,
+   "rank": 936
+  },
+  "DAVE THE DIVER - In the Jungle Content Pack": null,
+  "Darkest Dungeon®": null,
+  "Darkest Dungeon® II": null,
+  "Dawn of Man": {
+   "avg_viewers": 1,
+   "avg_channels": 1,
+   "rank": 13148
+  },
+  "Days Gone": {
+   "avg_viewers": 76,
+   "avg_channels": 22,
+   "rank": 619
+  },
+  "Dead Space": {
+   "avg_viewers": 1,
+   "avg_channels": 1,
+   "rank": 22400
+  },
+  "Dead by Daylight": {
+   "avg_viewers": 24372,
+   "avg_channels": 1562,
+   "rank": 13
+  },
+  "Deadzone: Rogue": {
+   "avg_viewers": 23,
+   "avg_channels": 3,
+   "rank": 1596
+  },
+  "DinoBones: Tidy Up the Museum": {
+   "avg_viewers": 34,
+   "avg_channels": 3,
+   "rank": 1338
+  },
+  "Disney Dreamlight Valley: The Keepsake Sea": null,
+  "Disney Dreamlight Valley: The Storybook Vale": null,
+  "Disney Dreamlight Valley: Wishblossom Ranch — Édition Deluxe": null,
+  "Dota 2": {
+   "avg_viewers": 58233,
+   "avg_channels": 924,
+   "rank": 6
+  },
+  "Dune: Awakening": {
+   "avg_viewers": 379,
+   "avg_channels": 58,
+   "rank": 258
+  },
+  "EA SPORTS FC™ 27": null,
+  "ELDEN RING NIGHTREIGN": {
+   "avg_viewers": 918,
+   "avg_channels": 82,
+   "rank": 153
+  },
+  "Eden Crafters": {
+   "avg_viewers": 4,
+   "avg_channels": 2,
+   "rank": 7889
+  },
+  "Enshrouded - Deluxe Upgrade Pack": null,
+  "Escape from Tarkov": {
+   "avg_viewers": 9547,
+   "avg_channels": 340,
+   "rank": 31
+  },
+  "Eslabong": {
+   "avg_viewers": 67,
+   "avg_channels": 1,
+   "rank": 1614
+  },
+  "Euro Truck Simulator 2 - Coaches": null,
+  "Europa Universalis IV": {
+   "avg_viewers": 106,
+   "avg_channels": 3,
+   "rank": 695
+  },
+  "F1® 25": null,
+  "Fallout 76": {
+   "avg_viewers": 313,
+   "avg_channels": 37,
+   "rank": 295
+  },
+  "Far Cry® 5": null,
+  "Farm Together 2": {
+   "avg_viewers": 7,
+   "avg_channels": 2,
+   "rank": 2804
+  },
+  "Farming Simulator 22": {
+   "avg_viewers": 18,
+   "avg_channels": 8,
+   "rank": 1371
+  },
+  "Fisher Online": {
+   "avg_viewers": 5,
+   "avg_channels": 2,
+   "rank": 3654
+  },
+  "Folded Fables: Tidy Up The Dragon Hoard": {
+   "avg_viewers": 42,
+   "avg_channels": 3,
+   "rank": 1348
+  },
+  "Football Manager 27": {
+   "avg_viewers": 942,
+   "avg_channels": 41,
+   "rank": 161
+  },
+  "Forager": {
+   "avg_viewers": 10,
+   "avg_channels": 2,
+   "rank": 3621
+  },
+  "Forza Horizon 6": {
+   "avg_viewers": 334,
+   "avg_channels": 70,
+   "rank": 268
+  },
+  "Foundation: Harvest Festival": null,
+  "Geo-Political Simulator 2027 Edition": null,
+  "Grand Theft Auto IV: The Complete Edition": null,
+  "Grand Theft Auto V Version améliorée": null,
+  "Graveyard Keeper 2": null,
+  "GrimKeep": {
+   "avg_viewers": 632,
+   "avg_channels": 6,
+   "rank": 1201
+  },
+  "Grounded": {
+   "avg_viewers": 45,
+   "avg_channels": 10,
+   "rank": 899
+  },
+  "Grounded 2": {
+   "avg_viewers": 127,
+   "avg_channels": 22,
+   "rank": 505
+  },
+  "Groundwork Simulator": {
+   "avg_viewers": 11,
+   "avg_channels": 2,
+   "rank": 2305
+  },
+  "HITMAN World of Assassination": {
+   "avg_viewers": 380,
+   "avg_channels": 17,
+   "rank": 285
+  },
+  "Hades": {
+   "avg_viewers": 86,
+   "avg_channels": 10,
+   "rank": 667
+  },
+  "Heart of the Machine": null,
+  "Hearts of Iron IV": {
+   "avg_viewers": 90,
+   "avg_channels": 10,
+   "rank": 653
+  },
+  "Hello Kitty Island Adventure": {
+   "avg_viewers": 29,
+   "avg_channels": 4,
+   "rank": 1335
+  },
+  "Heroes of Might and Magic: Olden Era": null,
+  "Hotel Architect": {
+   "avg_viewers": 77,
+   "avg_channels": 3,
+   "rank": 915
+  },
+  "Hozy": {
+   "avg_viewers": 26,
+   "avg_channels": 1,
+   "rank": 2051
+  },
+  "Héros Idle TD - Défense RPG": null,
+  "IGTAP: an Incremental Game That's Also a Platformer": {
+   "avg_viewers": 9,
+   "avg_channels": 1,
+   "rank": 8539
+  },
+  "IXION": {
+   "avg_viewers": 7,
+   "avg_channels": 1,
+   "rank": 4670
+  },
+  "IdleOn - Le MMO Incremental": null,
+  "Infinity Nikki": {
+   "avg_viewers": 677,
+   "avg_channels": 43,
+   "rank": 192
+  },
+  "Jurassic World Evolution 3": {
+   "avg_viewers": 11,
+   "avg_channels": 4,
+   "rank": 1900
+  },
+  "King Arthur: Knight's Tale": {
+   "avg_viewers": 7,
+   "avg_channels": 2,
+   "rank": 3655
+  },
+  "Kingdom Two Crowns: L'appel de l'Olympe": null,
+  "Kynseed": {
+   "avg_viewers": 7,
+   "avg_channels": 1,
+   "rank": 7726
+  },
+  "Lawn Mowing Simulator 2": {
+   "avg_viewers": 2,
+   "avg_channels": 1,
+   "rank": 6841
+  },
+  "Le Mans Ultimate": {
+   "avg_viewers": 463,
+   "avg_channels": 37,
+   "rank": 243
+  },
+  "Limbus Company": {
+   "avg_viewers": 126,
+   "avg_channels": 14,
+   "rank": 551
+  },
+  "Légion du hasard - Slotbound": null,
+  "MEMORIAPOLIS": {
+   "avg_viewers": 674,
+   "avg_channels": 1,
+   "rank": 1574
+  },
+  "Microsoft Flight Simulator 2024": {
+   "avg_viewers": 399,
+   "avg_channels": 41,
+   "rank": 266
+  },
+  "Moonstone Island": {
+   "avg_viewers": 6,
+   "avg_channels": 1,
+   "rank": 6148
+  },
+  "Morimens": {
+   "avg_viewers": 17,
+   "avg_channels": 3,
+   "rank": 2048
+  },
+  "My Free Zoo": {
+   "avg_viewers": 1,
+   "avg_channels": 1,
+   "rank": 24612
+  },
+  "My Time at Sandrock": {
+   "avg_viewers": 6,
+   "avg_channels": 2,
+   "rank": 3130
+  },
+  "NBA 2K27": {
+   "avg_viewers": 2306,
+   "avg_channels": 560,
+   "rank": 72
+  },
+  "NGL Biathlon 2027": null,
+  "Ne triez jamais par couleur": null,
+  "News Tower": {
+   "avg_viewers": 2,
+   "avg_channels": 1,
+   "rank": 8733
+  },
+  "Nivalis Nights": {
+   "avg_viewers": 27,
+   "avg_channels": 3,
+   "rank": 1493
+  },
+  "Norland": {
+   "avg_viewers": 4,
+   "avg_channels": 1,
+   "rank": 6459
+  },
+  "OCTOPATH TRAVELER™": null,
+  "Once Human": {
+   "avg_viewers": 2778,
+   "avg_channels": 149,
+   "rank": 78
+  },
+  "Orebound": {
+   "avg_viewers": 6,
+   "avg_channels": 1,
+   "rank": 6673
+  },
+  "Orion Blue": {
+   "avg_viewers": 17,
+   "avg_channels": 2,
+   "rank": 4039
+  },
+  "Our Life: Now & Forever": {
+   "avg_viewers": 10,
+   "avg_channels": 3,
+   "rank": 3445
+  },
+  "Out of Ore": {
+   "avg_viewers": 44,
+   "avg_channels": 2,
+   "rank": 1194
+  },
+  "Outer Wilds": {
+   "avg_viewers": 185,
+   "avg_channels": 13,
+   "rank": 447
+  },
+  "Pack d'extension Les Sims™ 4 Vie à la campagne": null,
+  "Paint the Town": {
+   "avg_viewers": 83,
+   "avg_channels": 2,
+   "rank": 1810
+  },
+  "Palia": {
+   "avg_viewers": 315,
+   "avg_channels": 23,
+   "rank": 310
+  },
+  "Parkitect": {
+   "avg_viewers": 6,
+   "avg_channels": 1,
+   "rank": 6402
+  },
+  "Police Chief Simulator": {
+   "avg_viewers": 5,
+   "avg_channels": 1,
+   "rank": 4582
+  },
+  "Probably Stolen - Cyberpunk Shopkeeper Sim": null,
+  "RACCOIN: Coin Pusher Roguelike": {
+   "avg_viewers": 13,
+   "avg_channels": 1,
+   "rank": 2718
+  },
+  "Ranch Simulator: Build, Hunt, Farm": null,
+  "Ravenswatch": {
+   "avg_viewers": 34,
+   "avg_channels": 4,
+   "rank": 1263
+  },
+  "ReStory: Chill Electronics Repairs": {
+   "avg_viewers": 103,
+   "avg_channels": 7,
+   "rank": 630
+  },
+  "Red Dead Redemption 2": null,
+  "Returnal™": null,
+  "Revolution Idle": {
+   "avg_viewers": 2,
+   "avg_channels": 1,
+   "rank": 9414
+  },
+  "RimWorld - Anomaly": null,
+  "RimWorld - Biotech": null,
+  "RimWorld - Ideology": null,
+  "RimWorld - Odyssey": null,
+  "RimWorld - Royalty": null,
+  "Risk of Rain 2": {
+   "avg_viewers": 132,
+   "avg_channels": 20,
+   "rank": 503
+  },
+  "Risk of Rain 2: Alloyed Collective": null,
+  "Risk of Rain 2: Hallowed Concepts": null,
+  "RoadCraft": {
+   "avg_viewers": 117,
+   "avg_channels": 11,
+   "rank": 582
+  },
+  "RoadCraft - Foundations Expansion": null,
+  "Rune Factory: Guardians of Azuma": {
+   "avg_viewers": 10,
+   "avg_channels": 2,
+   "rank": 2522
+  },
+  "RuneScape: Dragonwilds": {
+   "avg_viewers": 218,
+   "avg_channels": 30,
+   "rank": 369
+  },
+  "Rust": {
+   "avg_viewers": 3343,
+   "avg_channels": 207,
+   "rank": 65
+  },
+  "SPORE™": null,
+  "Sandustry": {
+   "avg_viewers": 11,
+   "avg_channels": 2,
+   "rank": 2955
+  },
+  "Scam With Your Friends": null,
+  "Shelves and Sorcery: Tidy Up the Enchanted Shop": {
+   "avg_viewers": 9,
+   "avg_channels": 1,
+   "rank": 4386
+  },
+  "Shop Titans": {
+   "avg_viewers": 4,
+   "avg_channels": 1,
+   "rank": 7488
+  },
+  "Sid Meier's Civilization VII": {
+   "avg_viewers": 12,
+   "avg_channels": 3,
+   "rank": 2005
+  },
+  "Sid Meier’s Civilization® VI": null,
+  "Sintopia": {
+   "avg_viewers": 7,
+   "avg_channels": 1,
+   "rank": 6730
+  },
+  "Sky : Enfants de la Lumière": null,
+  "Slay the Spire 2": null,
+  "SnowRunner": {
+   "avg_viewers": 109,
+   "avg_channels": 31,
+   "rank": 507
+  },
+  "Sol Cesto": {
+   "avg_viewers": 27,
+   "avg_channels": 1,
+   "rank": 2881
+  },
+  "Sons Of The Forest": {
+   "avg_viewers": 160,
+   "avg_channels": 21,
+   "rank": 459
+  },
+  "Spirit City: Lofi Sessions": {
+   "avg_viewers": 52,
+   "avg_channels": 6,
+   "rank": 908
+  },
+  "Spiritfarer®: édition Farewell": null,
+  "StarRupture": {
+   "avg_viewers": 18,
+   "avg_channels": 3,
+   "rank": 1712
+  },
+  "Subnautica: Below Zero": {
+   "avg_viewers": 22,
+   "avg_channels": 3,
+   "rank": 1591
+  },
+  "Tabletop Game Shop Simulator": {
+   "avg_viewers": 208,
+   "avg_channels": 1,
+   "rank": 1664
+  },
+  "Tales of Seikyu": {
+   "avg_viewers": 7,
+   "avg_channels": 1,
+   "rank": 6653
+  },
+  "Tales of the Shire: Un jeu Seigneur des Anneaux™": null,
+  "The Binding of Isaac: Rebirth": {
+   "avg_viewers": 2,
+   "avg_channels": 1,
+   "rank": 27524
+  },
+  "The Brave Few": {
+   "avg_viewers": 4,
+   "avg_channels": 1,
+   "rank": 23618
+  },
+  "The Isle": {
+   "avg_viewers": 1813,
+   "avg_channels": 80,
+   "rank": 104
+  },
+  "The Last Spell": {
+   "avg_viewers": 7,
+   "avg_channels": 1,
+   "rank": 4999
+  },
+  "The Last of Us™ Part I": null,
+  "The Last of Us™ Part II Remastered": null,
+  "The Lord of the Rings Online™": null,
+  "The Planet Crafter": null,
+  "The Sims™ 4": null,
+  "The Sims™ 4 City Living": null,
+  "The Spell Brigade": {
+   "avg_viewers": 94,
+   "avg_channels": 4,
+   "rank": 751
+  },
+  "The Wandering Village": {
+   "avg_viewers": 9,
+   "avg_channels": 1,
+   "rank": 5651
+  },
+  "The Witcher 3: Wild Hunt — Remastered": null,
+  "Tiny Eden": {
+   "avg_viewers": 19,
+   "avg_channels": 1,
+   "rank": 2852
+  },
+  "Train Simulator Classic": {
+   "avg_viewers": 16,
+   "avg_channels": 1,
+   "rank": 2981
+  },
+  "Travellers Rest": {
+   "avg_viewers": 12,
+   "avg_channels": 2,
+   "rank": 2493
+  },
+  "Turing Complete": null,
+  "Umamusume: Pretty Derby": {
+   "avg_viewers": 139,
+   "avg_channels": 12,
+   "rank": 533
+  },
+  "Victoria 3": {
+   "avg_viewers": 24,
+   "avg_channels": 2,
+   "rank": 1789
+  },
+  "WARDOGS": {
+   "avg_viewers": 3620,
+   "avg_channels": 274,
+   "rank": 60
+  },
+  "Wanderstop": {
+   "avg_viewers": 6,
+   "avg_channels": 1,
+   "rank": 5565
+  },
+  "War Thunder": {
+   "avg_viewers": 2214,
+   "avg_channels": 128,
+   "rank": 93
+  },
+  "When Chests Rain Tons of Loot": {
+   "avg_viewers": 676,
+   "avg_channels": 2,
+   "rank": 631
+  },
+  "Workers & Resources: Soviet Republic": {
+   "avg_viewers": 172,
+   "avg_channels": 5,
+   "rank": 492
+  },
+  "Workers & Resources: Soviet Republic - Space Program": null,
+  "Worshippers of Cthulhu": {
+   "avg_viewers": 6,
+   "avg_channels": 1,
+   "rank": 9019
+  },
+  "Yu-Gi-Oh! Master Duel": {
+   "avg_viewers": 1035,
+   "avg_channels": 40,
+   "rank": 149
+  },
+  "inZOI": {
+   "avg_viewers": 32,
+   "avg_channels": 3,
+   "rank": 1332
+  },
+  "theHunter: Call of the Wild™": null,
+  "Éditeur de jeu Football Manager 27": null,
+  "下一站江湖Ⅱ": null
+ },
+ "steam_meilleures_ventes": {
+  "colonie": [
+   {
+    "appid": "294100",
+    "titre": "RimWorld",
+    "sortie": "17 oct. 2018",
+    "rang": 1
+   },
+   {
+    "appid": "690830",
+    "titre": "Foundation",
+    "sortie": "31 janv. 2025",
+    "rang": 2
+   },
+   {
+    "appid": "1062090",
+    "titre": "Timberborn",
+    "sortie": "12 mars 2026",
+    "rang": 3
+   },
+   {
+    "appid": "1363080",
+    "titre": "Manor Lords",
+    "sortie": "26 avr. 2024",
+    "rang": 4
+   },
+   {
+    "appid": "1113120",
+    "titre": "IXION",
+    "sortie": "7 déc. 2022",
+    "rang": 5
+   },
+   {
+    "appid": "2213700",
+    "titre": "Sintopia",
+    "sortie": "16 avr. 2026",
+    "rang": 6
+   },
+   {
+    "appid": "1336490",
+    "titre": "Against the Storm",
+    "sortie": "8 déc. 2023",
+    "rang": 7
+   },
+   {
+    "appid": "5218850",
+    "titre": "Geo-Political Simulator 2027 Edition",
+    "sortie": "24 nov. 2026",
+    "rang": 8
+   },
+   {
+    "appid": "1368140",
+    "titre": "Corsair Cove",
+    "sortie": "31 juil. 2026",
+    "rang": 9
+   },
+   {
+    "appid": "701160",
+    "titre": "Kingdom Two Crowns",
+    "sortie": "11 déc. 2018",
+    "rang": 10
+   },
+   {
+    "appid": "1631270",
+    "titre": "StarRupture",
+    "sortie": "6 janv. 2026",
+    "rang": 11
+   },
+   {
+    "appid": "784150",
+    "titre": "Workers & Resources: Soviet Republic",
+    "sortie": "20 juin 2024",
+    "rang": 12
+   },
+   {
+    "appid": "1044720",
+    "titre": "Farthest Frontier",
+    "sortie": "23 oct. 2025",
+    "rang": 13
+   },
+   {
+    "appid": "2668000",
+    "titre": "Wizdom Academy",
+    "sortie": "30 nov. 2026",
+    "rang": 14
+   },
+   {
+    "appid": "2292800",
+    "titre": "Blacksmith Master",
+    "sortie": "19 nov. 2026",
+    "rang": 15
+   },
+   {
+    "appid": "3022790",
+    "titre": "RimWorld - Odyssey",
+    "sortie": "11 juil. 2025",
+    "rang": 16
+   },
+   {
+    "appid": "5372890",
+    "titre": "Amberfall: Village Defense",
+    "sortie": "30 nov. 2026",
+    "rang": 17
+   },
+   {
+    "appid": "1601580",
+    "titre": "Frostpunk 2",
+    "sortie": "20 sept. 2024",
+    "rang": 18
+   },
+   {
+    "appid": "1826140",
+    "titre": "RimWorld - Biotech",
+    "sortie": "21 oct. 2022",
+    "rang": 19
+   },
+   {
+    "appid": "2763740",
+    "titre": "Revolution Idle",
+    "sortie": "1 mai 2025",
+    "rang": 20
+   },
+   {
+    "appid": "2646460",
+    "titre": "Soulmask",
+    "sortie": "9 avr. 2026",
+    "rang": 21
+   },
+   {
+    "appid": "17390",
+    "titre": "SPORE™",
+    "sortie": "19 déc. 2008",
+    "rang": 22
+   },
+   {
+    "appid": "5303130",
+    "titre": "Workers & Resources: Soviet Republic - Space Program",
+    "sortie": "23 nov. 2026",
+    "rang": 23
+   },
+   {
+    "appid": "858810",
+    "titre": "Dawn of Man",
+    "sortie": "1 mars 2019",
+    "rang": 24
+   },
+   {
+    "appid": "2001070",
+    "titre": "Heart of the Machine",
+    "sortie": "6 mars 2026",
+    "rang": 25
+   },
+   {
+    "appid": "1606180",
+    "titre": "下一站江湖Ⅱ",
+    "sortie": "17 avr. 2024",
+    "rang": 26
+   },
+   {
+    "appid": "2467810",
+    "titre": "Orebound",
+    "sortie": "24 oct. 2024",
+    "rang": 27
+   },
+   {
+    "appid": "1121640",
+    "titre": "The Wandering Village",
+    "sortie": "17 juil. 2025",
+    "rang": 28
+   },
+   {
+    "appid": "2570210",
+    "titre": "Eden Crafters",
+    "sortie": "7 mai 2026",
+    "rang": 29
+   },
+   {
+    "appid": "1392840",
+    "titre": "RimWorld - Ideology",
+    "sortie": "20 juil. 2021",
+    "rang": 30
+   },
+   {
+    "appid": "1313140",
+    "titre": "Cult of the Lamb",
+    "sortie": "11 aout 2022",
+    "rang": 31
+   },
+   {
+    "appid": "2228280",
+    "titre": "MEMORIAPOLIS",
+    "sortie": "30 avr. 2025",
+    "rang": 32
+   },
+   {
+    "appid": "2807150",
+    "titre": "Worshippers of Cthulhu",
+    "sortie": "22 mai 2025",
+    "rang": 33
+   },
+   {
+    "appid": "1857090",
+    "titre": "Norland",
+    "sortie": "18 juil. 2024",
+    "rang": 34
+   },
+   {
+    "appid": "2380740",
+    "titre": "RimWorld - Anomaly",
+    "sortie": "11 avr. 2024",
+    "rang": 35
+   },
+   {
+    "appid": "3861740",
+    "titre": "A Thousand Cloys",
+    "sortie": "23 nov. 2026",
+    "rang": 36
+   },
+   {
+    "appid": "2736340",
+    "titre": "Kingdom Two Crowns: L'appel de l'Olympe",
+    "sortie": "8 oct. 2024",
+    "rang": 37
+   },
+   {
+    "appid": "4672030",
+    "titre": "Malignus",
+    "sortie": "18 nov. 2026",
+    "rang": 38
+   },
+   {
+    "appid": "1149640",
+    "titre": "RimWorld - Royalty",
+    "sortie": "24 févr. 2020",
+    "rang": 39
+   },
+   {
+    "appid": "1162750",
+    "titre": "Songs of Syx",
+    "sortie": "21 sept. 2020",
+    "rang": 40
+   }
+  ],
+  "city-builder": [
+   {
+    "appid": "1466860",
+    "titre": "Age of Empires IV: Anniversary Edition",
+    "sortie": "28 oct. 2021",
+    "rang": 1
+   },
+   {
+    "appid": "4025700",
+    "titre": "Heartopia",
+    "sortie": "16 janv. 2026",
+    "rang": 2
+   },
+   {
+    "appid": "813780",
+    "titre": "Age of Empires II: Definitive Edition",
+    "sortie": "14 nov. 2019",
+    "rang": 3
+   },
+   {
+    "appid": "3219030",
+    "titre": "Planet Zoo 2",
+    "sortie": "13 oct. 2026",
+    "rang": 4
+   },
+   {
+    "appid": "294100",
+    "titre": "RimWorld",
+    "sortie": "17 oct. 2018",
+    "rang": 5
+   },
+   {
+    "appid": "690830",
+    "titre": "Foundation",
+    "sortie": "31 janv. 2025",
+    "rang": 6
+   },
+   {
+    "appid": "1062090",
+    "titre": "Timberborn",
+    "sortie": "12 mars 2026",
+    "rang": 7
+   },
+   {
+    "appid": "916440",
+    "titre": "Anno 1800",
+    "sortie": "16 avr. 2019",
+    "rang": 8
+   },
+   {
+    "appid": "2958130",
+    "titre": "Jurassic World Evolution 3",
+    "sortie": "21 oct. 2025",
+    "rang": 9
+   },
+   {
+    "appid": "1363080",
+    "titre": "Manor Lords",
+    "sortie": "26 avr. 2024",
+    "rang": 10
+   },
+   {
+    "appid": "1602000",
+    "titre": "Hotel Architect",
+    "sortie": "14 mai 2026",
+    "rang": 11
+   },
+   {
+    "appid": "4493130",
+    "titre": "Ski-E-O! Ski Resort Tycoon",
+    "sortie": "12 nov. 2026",
+    "rang": 12
+   },
+   {
+    "appid": "3493540",
+    "titre": "Transport Fever 3",
+    "sortie": "29 sept. 2026",
+    "rang": 13
+   },
+   {
+    "appid": "1113120",
+    "titre": "IXION",
+    "sortie": "7 déc. 2022",
+    "rang": 14
+   },
+   {
+    "appid": "1295660",
+    "titre": "Sid Meier's Civilization VII",
+    "sortie": "10 févr. 2025",
+    "rang": 15
+   },
+   {
+    "appid": "949230",
+    "titre": "Cities: Skylines II",
+    "sortie": "24 oct. 2023",
+    "rang": 16
+   },
+   {
+    "appid": "2213700",
+    "titre": "Sintopia",
+    "sortie": "16 avr. 2026",
+    "rang": 17
+   },
+   {
+    "appid": "289070",
+    "titre": "Sid Meier’s Civilization® VI",
+    "sortie": "20 oct. 2016",
+    "rang": 18
+   },
+   {
+    "appid": "2456740",
+    "titre": "inZOI",
+    "sortie": "27 mars 2025",
+    "rang": 19
+   },
+   {
+    "appid": "24010",
+    "titre": "Train Simulator Classic",
+    "sortie": "17 sept. 2015",
+    "rang": 20
+   },
+   {
+    "appid": "2688950",
+    "titre": "Planet Coaster 2",
+    "sortie": "6 nov. 2024",
+    "rang": 21
+   },
+   {
+    "appid": "427520",
+    "titre": "Factorio",
+    "sortie": "14 aout 2020",
+    "rang": 22
+   },
+   {
+    "appid": "1336490",
+    "titre": "Against the Storm",
+    "sortie": "8 déc. 2023",
+    "rang": 23
+   },
+   {
+    "appid": "3274580",
+    "titre": "Anno 117: Pax Romana",
+    "sortie": "12 nov. 2025",
+    "rang": 24
+   },
+   {
+    "appid": "1368140",
+    "titre": "Corsair Cove",
+    "sortie": "31 juil. 2026",
+    "rang": 25
+   },
+   {
+    "appid": "701160",
+    "titre": "Kingdom Two Crowns",
+    "sortie": "11 déc. 2018",
+    "rang": 26
+   },
+   {
+    "appid": "784150",
+    "titre": "Workers & Resources: Soviet Republic",
+    "sortie": "20 juin 2024",
+    "rang": 27
+   },
+   {
+    "appid": "255710",
+    "titre": "Cities: Skylines",
+    "sortie": "10 mars 2015",
+    "rang": 28
+   },
+   {
+    "appid": "1273400",
+    "titre": "Construction Simulator",
+    "sortie": "20 sept. 2022",
+    "rang": 29
+   },
+   {
+    "appid": "1044720",
+    "titre": "Farthest Frontier",
+    "sortie": "23 oct. 2025",
+    "rang": 30
+   },
+   {
+    "appid": "2292800",
+    "titre": "Blacksmith Master",
+    "sortie": "19 nov. 2026",
+    "rang": 31
+   },
+   {
+    "appid": "3022790",
+    "titre": "RimWorld - Odyssey",
+    "sortie": "11 juil. 2025",
+    "rang": 32
+   },
+   {
+    "appid": "4713280",
+    "titre": "Foundation: Harvest Festival",
+    "sortie": "8 oct. 2026",
+    "rang": 33
+   },
+   {
+    "appid": "933110",
+    "titre": "Age of Empires III: Definitive Edition",
+    "sortie": "15 oct. 2020",
+    "rang": 34
+   },
+   {
+    "appid": "2185060",
+    "titre": "Two Point Museum",
+    "sortie": "4 mars 2025",
+    "rang": 35
+   },
+   {
+    "appid": "1235731",
+    "titre": "The Sims™ 4 City Living",
+    "sortie": "18 juin 2020",
+    "rang": 36
+   },
+   {
+    "appid": "694130",
+    "titre": "My Free Zoo",
+    "sortie": "28 nov. 2017",
+    "rang": 37
+   },
+   {
+    "appid": "3219700",
+    "titre": "Age of Empires II: DE – The Last Chieftains",
+    "sortie": "17 févr. 2026",
+    "rang": 38
+   },
+   {
+    "appid": "453090",
+    "titre": "Parkitect",
+    "sortie": "29 nov. 2018",
+    "rang": 39
+   },
+   {
+    "appid": "1649950",
+    "titre": "News Tower",
+    "sortie": "18 nov. 2025",
+    "rang": 40
+   }
+  ],
+  "construction de base": [
+   {
+    "appid": "4262460",
+    "titre": "ROB RUN",
+    "sortie": "4 nov. 2026",
+    "rang": 1
+   },
+   {
+    "appid": "1203620",
+    "titre": "Enshrouded",
+    "sortie": "15 oct. 2026",
+    "rang": 2
+   },
+   {
+    "appid": "1466860",
+    "titre": "Age of Empires IV: Anniversary Edition",
+    "sortie": "28 oct. 2021",
+    "rang": 3
+   },
+   {
+    "appid": "1172710",
+    "titre": "Dune: Awakening",
+    "sortie": "10 juin 2025",
+    "rang": 4
+   },
+   {
+    "appid": "5335510",
+    "titre": "Moon Sweepers",
+    "sortie": "23 oct. 2026",
+    "rang": 5
+   },
+   {
+    "appid": "1962700",
+    "titre": "Subnautica 2",
+    "sortie": "14 mai 2026",
+    "rang": 6
+   },
+   {
+    "appid": "813780",
+    "titre": "Age of Empires II: Definitive Edition",
+    "sortie": "14 nov. 2019",
+    "rang": 7
+   },
+   {
+    "appid": "2399830",
+    "titre": "ARK: Survival Ascended",
+    "sortie": "25 oct. 2023",
+    "rang": 8
+   },
+   {
+    "appid": "5458210",
+    "titre": "How They Built the Pyramids",
+    "sortie": "13 nov. 2026",
+    "rang": 9
+   },
+   {
+    "appid": "1934680",
+    "titre": "Age of Mythology: Retold",
+    "sortie": "4 sept. 2024",
+    "rang": 10
+   },
+   {
+    "appid": "294100",
+    "titre": "RimWorld",
+    "sortie": "17 oct. 2018",
+    "rang": 11
+   },
+   {
+    "appid": "2661300",
+    "titre": "Grounded 2",
+    "sortie": "29 juil. 2025",
+    "rang": 12
+   },
+   {
+    "appid": "690830",
+    "titre": "Foundation",
+    "sortie": "31 janv. 2025",
+    "rang": 13
+   },
+   {
+    "appid": "2139460",
+    "titre": "Once Human",
+    "sortie": "9 juil. 2024",
+    "rang": 14
+   },
+   {
+    "appid": "2958130",
+    "titre": "Jurassic World Evolution 3",
+    "sortie": "21 oct. 2025",
+    "rang": 15
+   },
+   {
+    "appid": "1062090",
+    "titre": "Timberborn",
+    "sortie": "12 mars 2026",
+    "rang": 16
+   },
+   {
+    "appid": "1867240",
+    "titre": "WARDOGS",
+    "sortie": "10 sept. 2026",
+    "rang": 17
+   },
+   {
+    "appid": "1326470",
+    "titre": "Sons Of The Forest",
+    "sortie": "22 févr. 2024",
+    "rang": 18
+   },
+   {
+    "appid": "1363080",
+    "titre": "Manor Lords",
+    "sortie": "26 avr. 2024",
+    "rang": 19
+   },
+   {
+    "appid": "962130",
+    "titre": "Grounded",
+    "sortie": "27 sept. 2022",
+    "rang": 20
+   },
+   {
+    "appid": "3164500",
+    "titre": "Schedule I",
+    "sortie": "24 mars 2025",
+    "rang": 21
+   },
+   {
+    "appid": "4493130",
+    "titre": "Ski-E-O! Ski Resort Tycoon",
+    "sortie": "12 nov. 2026",
+    "rang": 22
+   },
+   {
+    "appid": "2104890",
+    "titre": "RoadCraft",
+    "sortie": "20 mai 2025",
+    "rang": 23
+   },
+   {
+    "appid": "1113120",
+    "titre": "IXION",
+    "sortie": "7 déc. 2022",
+    "rang": 24
+   },
+   {
+    "appid": "892970",
+    "titre": "Valheim",
+    "sortie": "9 sept. 2026",
+    "rang": 25
+   },
+   {
+    "appid": "346110",
+    "titre": "ARK: Survival Evolved",
+    "sortie": "27 aout 2017",
+    "rang": 26
+   },
+   {
+    "appid": "526870",
+    "titre": "Satisfactory",
+    "sortie": "10 sept. 2024",
+    "rang": 27
+   },
+   {
+    "appid": "1623730",
+    "titre": "Palworld",
+    "sortie": "9 juil. 2026",
+    "rang": 28
+   },
+   {
+    "appid": "4732690",
+    "titre": "Arknights: Endfield",
+    "sortie": "14 oct. 2026",
+    "rang": 29
+   },
+   {
+    "appid": "1151340",
+    "titre": "Fallout 76",
+    "sortie": "14 avr. 2020",
+    "rang": 30
+   },
+   {
+    "appid": "4018330",
+    "titre": "Lord of Undead",
+    "sortie": "18 nov. 2026",
+    "rang": 31
+   },
+   {
+    "appid": "2487190",
+    "titre": "Main Sequence",
+    "sortie": "12 nov. 2026",
+    "rang": 32
+   },
+   {
+    "appid": "1374490",
+    "titre": "RuneScape: Dragonwilds",
+    "sortie": "15 sept. 2026",
+    "rang": 33
+   },
+   {
+    "appid": "648800",
+    "titre": "Raft",
+    "sortie": "20 juin 2022",
+    "rang": 34
+   },
+   {
+    "appid": "2213700",
+    "titre": "Sintopia",
+    "sortie": "16 avr. 2026",
+    "rang": 35
+   },
+   {
+    "appid": "848450",
+    "titre": "Subnautica: Below Zero",
+    "sortie": "13 mai 2021",
+    "rang": 36
+   },
+   {
+    "appid": "427520",
+    "titre": "Factorio",
+    "sortie": "14 aout 2020",
+    "rang": 37
+   },
+   {
+    "appid": "4951850",
+    "titre": "Enshrouded - Deluxe Upgrade Pack",
+    "sortie": "15 oct. 2026",
+    "rang": 38
+   },
+   {
+    "appid": "1336490",
+    "titre": "Against the Storm",
+    "sortie": "8 déc. 2023",
+    "rang": 39
+   },
+   {
+    "appid": "701160",
+    "titre": "Kingdom Two Crowns",
+    "sortie": "11 déc. 2018",
+    "rang": 40
+   }
+  ],
+  "gestion": [
+   {
+    "appid": "4530370",
+    "titre": "Football Manager 27",
+    "sortie": "10 nov. 2026",
+    "rang": 1
+   },
+   {
+    "appid": "4356430",
+    "titre": "NBA 2K27",
+    "sortie": "3 sept. 2026",
+    "rang": 2
+   },
+   {
+    "appid": "227300",
+    "titre": "Euro Truck Simulator 2",
+    "sortie": "12 oct. 2012",
+    "rang": 3
+   },
+   {
+    "appid": "1466860",
+    "titre": "Age of Empires IV: Anniversary Edition",
+    "sortie": "28 oct. 2021",
+    "rang": 4
+   },
+   {
+    "appid": "1158310",
+    "titre": "Crusader Kings III",
+    "sortie": "1 sept. 2020",
+    "rang": 5
+   },
+   {
+    "appid": "5472080",
+    "titre": "SHRED A BILLION",
+    "sortie": "24 nov. 2026",
+    "rang": 6
+   },
+   {
+    "appid": "4019220",
+    "titre": "Dressmaker",
+    "sortie": "21 sept. 2026",
+    "rang": 7
+   },
+   {
+    "appid": "281990",
+    "titre": "Stellaris",
+    "sortie": "9 mai 2016",
+    "rang": 8
+   },
+   {
+    "appid": "5185890",
+    "titre": "Zombies Aren't Real",
+    "sortie": "13 nov. 2026",
+    "rang": 9
+   },
+   {
+    "appid": "5458210",
+    "titre": "How They Built the Pyramids",
+    "sortie": "13 nov. 2026",
+    "rang": 10
+   },
+   {
+    "appid": "3219030",
+    "titre": "Planet Zoo 2",
+    "sortie": "13 oct. 2026",
+    "rang": 11
+   },
+   {
+    "appid": "4738220",
+    "titre": "NGL Biathlon 2027",
+    "sortie": "25 nov. 2026",
+    "rang": 12
+   },
+   {
+    "appid": "294100",
+    "titre": "RimWorld",
+    "sortie": "17 oct. 2018",
+    "rang": 13
+   },
+   {
+    "appid": "690830",
+    "titre": "Foundation",
+    "sortie": "31 janv. 2025",
+    "rang": 14
+   },
+   {
+    "appid": "3727090",
+    "titre": "Horses of Hoofprint Bay",
+    "sortie": "4 nov. 2026",
+    "rang": 15
+   },
+   {
+    "appid": "4113940",
+    "titre": "Sovereign Tower",
+    "sortie": "6 aout 2026",
+    "rang": 16
+   },
+   {
+    "appid": "916440",
+    "titre": "Anno 1800",
+    "sortie": "16 avr. 2019",
+    "rang": 17
+   },
+   {
+    "appid": "2958130",
+    "titre": "Jurassic World Evolution 3",
+    "sortie": "21 oct. 2025",
+    "rang": 18
+   },
+   {
+    "appid": "1062090",
+    "titre": "Timberborn",
+    "sortie": "12 mars 2026",
+    "rang": 19
+   },
+   {
+    "appid": "4990940",
+    "titre": "PC Store Together",
+    "sortie": "24 nov. 2026",
+    "rang": 20
+   },
+   {
+    "appid": "4348910",
+    "titre": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+    "sortie": "28 oct. 2026",
+    "rang": 21
+   },
+   {
+    "appid": "1363080",
+    "titre": "Manor Lords",
+    "sortie": "26 avr. 2024",
+    "rang": 22
+   },
+   {
+    "appid": "2300320",
+    "titre": "Farming Simulator 25",
+    "sortie": "12 nov. 2024",
+    "rang": 23
+   },
+   {
+    "appid": "236850",
+    "titre": "Europa Universalis IV",
+    "sortie": "13 aout 2013",
+    "rang": 24
+   },
+   {
+    "appid": "3493540",
+    "titre": "Transport Fever 3",
+    "sortie": "29 sept. 2026",
+    "rang": 25
+   },
+   {
+    "appid": "3164500",
+    "titre": "Schedule I",
+    "sortie": "24 mars 2025",
+    "rang": 26
+   },
+   {
+    "appid": "4493130",
+    "titre": "Ski-E-O! Ski Resort Tycoon",
+    "sortie": "12 nov. 2026",
+    "rang": 27
+   },
+   {
+    "appid": "1602000",
+    "titre": "Hotel Architect",
+    "sortie": "14 mai 2026",
+    "rang": 28
+   },
+   {
+    "appid": "1113120",
+    "titre": "IXION",
+    "sortie": "7 déc. 2022",
+    "rang": 29
+   },
+   {
+    "appid": "949230",
+    "titre": "Cities: Skylines II",
+    "sortie": "24 oct. 2023",
+    "rang": 30
+   },
+   {
+    "appid": "4530440",
+    "titre": "Éditeur de jeu Football Manager 27",
+    "sortie": "10 nov. 2026",
+    "rang": 31
+   },
+   {
+    "appid": "3105440",
+    "titre": "Heroes of Might and Magic: Olden Era",
+    "sortie": "30 avr. 2026",
+    "rang": 32
+   },
+   {
+    "appid": "289070",
+    "titre": "Sid Meier’s Civilization® VI",
+    "sortie": "20 oct. 2016",
+    "rang": 33
+   },
+   {
+    "appid": "2213700",
+    "titre": "Sintopia",
+    "sortie": "16 avr. 2026",
+    "rang": 34
+   },
+   {
+    "appid": "5455960",
+    "titre": "Round and Round Inc.",
+    "sortie": "12 nov. 2026",
+    "rang": 35
+   },
+   {
+    "appid": "4560660",
+    "titre": "Eslabong",
+    "sortie": "24 aout 2026",
+    "rang": 36
+   },
+   {
+    "appid": "5228920",
+    "titre": "Brick by Brick: Tidy Up the Small Town!",
+    "sortie": "15 oct. 2026",
+    "rang": 37
+   },
+   {
+    "appid": "1476970",
+    "titre": "IdleOn - Le MMO Incremental",
+    "sortie": "6 nov. 2025",
+    "rang": 38
+   },
+   {
+    "appid": "921570",
+    "titre": "OCTOPATH TRAVELER™",
+    "sortie": "7 juin 2019",
+    "rang": 39
+   },
+   {
+    "appid": "270880",
+    "titre": "American Truck Simulator",
+    "sortie": "2 févr. 2016",
+    "rang": 40
+   }
+  ],
+  "automatisation": [
+   {
+    "appid": "5335510",
+    "titre": "Moon Sweepers",
+    "sortie": "23 oct. 2026",
+    "rang": 1
+   },
+   {
+    "appid": "5472080",
+    "titre": "SHRED A BILLION",
+    "sortie": "24 nov. 2026",
+    "rang": 2
+   },
+   {
+    "appid": "5458210",
+    "titre": "How They Built the Pyramids",
+    "sortie": "13 nov. 2026",
+    "rang": 3
+   },
+   {
+    "appid": "1062090",
+    "titre": "Timberborn",
+    "sortie": "12 mars 2026",
+    "rang": 4
+   },
+   {
+    "appid": "3164500",
+    "titre": "Schedule I",
+    "sortie": "24 mars 2025",
+    "rang": 5
+   },
+   {
+    "appid": "5066010",
+    "titre": "Here Comes the Horde",
+    "sortie": "16 nov. 2026",
+    "rang": 6
+   },
+   {
+    "appid": "2104890",
+    "titre": "RoadCraft",
+    "sortie": "20 mai 2025",
+    "rang": 7
+   },
+   {
+    "appid": "5266240",
+    "titre": "Potato Please",
+    "sortie": "3 nov. 2026",
+    "rang": 8
+   },
+   {
+    "appid": "1623730",
+    "titre": "Palworld",
+    "sortie": "9 juil. 2026",
+    "rang": 9
+   },
+   {
+    "appid": "4732690",
+    "titre": "Arknights: Endfield",
+    "sortie": "14 oct. 2026",
+    "rang": 10
+   },
+   {
+    "appid": "2487190",
+    "titre": "Main Sequence",
+    "sortie": "12 nov. 2026",
+    "rang": 11
+   },
+   {
+    "appid": "526870",
+    "titre": "Satisfactory",
+    "sortie": "10 sept. 2024",
+    "rang": 12
+   },
+   {
+    "appid": "2213700",
+    "titre": "Sintopia",
+    "sortie": "16 avr. 2026",
+    "rang": 13
+   },
+   {
+    "appid": "5455960",
+    "titre": "Round and Round Inc.",
+    "sortie": "12 nov. 2026",
+    "rang": 14
+   },
+   {
+    "appid": "427520",
+    "titre": "Factorio",
+    "sortie": "14 aout 2020",
+    "rang": 15
+   },
+   {
+    "appid": "2938460",
+    "titre": "Police Chief Simulator",
+    "sortie": "17 sept. 2026",
+    "rang": 16
+   },
+   {
+    "appid": "1631270",
+    "titre": "StarRupture",
+    "sortie": "6 janv. 2026",
+    "rang": 17
+   },
+   {
+    "appid": "1677110",
+    "titre": "Lightyear Frontier",
+    "sortie": "4 nov. 2026",
+    "rang": 18
+   },
+   {
+    "appid": "529340",
+    "titre": "Victoria 3",
+    "sortie": "25 oct. 2022",
+    "rang": 19
+   },
+   {
+    "appid": "4369130",
+    "titre": "Chop Chop Inc.",
+    "sortie": "7 aout 2026",
+    "rang": 20
+   },
+   {
+    "appid": "4358690",
+    "titre": "Graveyard Keeper 2",
+    "sortie": "22 sept. 2026",
+    "rang": 21
+   },
+   {
+    "appid": "5258340",
+    "titre": "One Million Coins",
+    "sortie": "13 oct. 2026",
+    "rang": 22
+   },
+   {
+    "appid": "5160800",
+    "titre": "Find The Needle",
+    "sortie": "6 nov. 2026",
+    "rang": 23
+   },
+   {
+    "appid": "3524750",
+    "titre": "Tabletop Game Shop Simulator",
+    "sortie": "28 mai 2026",
+    "rang": 24
+   },
+   {
+    "appid": "2764460",
+    "titre": "Sandustry",
+    "sortie": "13 aout 2026",
+    "rang": 25
+   },
+   {
+    "appid": "1284190",
+    "titre": "The Planet Crafter",
+    "sortie": "10 avr. 2024",
+    "rang": 26
+   },
+   {
+    "appid": "5569910",
+    "titre": "Paint the Town",
+    "sortie": "27 nov. 2026",
+    "rang": 27
+   },
+   {
+    "appid": "2763740",
+    "titre": "Revolution Idle",
+    "sortie": "1 mai 2025",
+    "rang": 28
+   },
+   {
+    "appid": "1444480",
+    "titre": "Turing Complete",
+    "sortie": "2 oct. 2021",
+    "rang": 29
+   },
+   {
+    "appid": "2646460",
+    "titre": "Soulmask",
+    "sortie": "9 avr. 2026",
+    "rang": 30
+   },
+   {
+    "appid": "5475960",
+    "titre": "Incremental Traffic",
+    "sortie": "1 nov. 2026",
+    "rang": 31
+   },
+   {
+    "appid": "4098030",
+    "titre": "Shipping Store Simulator 2037",
+    "sortie": "14 oct. 2026",
+    "rang": 32
+   },
+   {
+    "appid": "4364730",
+    "titre": "IGTAP: an Incremental Game That's Also a Platformer",
+    "sortie": "21 sept. 2026",
+    "rang": 33
+   },
+   {
+    "appid": "5088440",
+    "titre": "Rip It! Card Collector",
+    "sortie": "30 oct. 2026",
+    "rang": 34
+   },
+   {
+    "appid": "5075700",
+    "titre": "RoadCraft - Foundations Expansion",
+    "sortie": "3 nov. 2026",
+    "rang": 35
+   },
+   {
+    "appid": "5181520",
+    "titre": "Mycelarium",
+    "sortie": "3 nov. 2026",
+    "rang": 36
+   },
+   {
+    "appid": "1169040",
+    "titre": "Necesse",
+    "sortie": "16 oct. 2025",
+    "rang": 37
+   },
+   {
+    "appid": "2467810",
+    "titre": "Orebound",
+    "sortie": "24 oct. 2024",
+    "rang": 38
+   },
+   {
+    "appid": "2060160",
+    "titre": "The Farmer Was Replaced",
+    "sortie": "10 oct. 2025",
+    "rang": 39
+   },
+   {
+    "appid": "2897580",
+    "titre": "Héros Idle TD - Défense RPG",
+    "sortie": "3 mai 2024",
+    "rang": 40
+   }
+  ],
+  "simulation": [
+   {
+    "appid": "4080220",
+    "titre": "EA SPORTS FC™ 27",
+    "sortie": "24 sept. 2026",
+    "rang": 1
+   },
+   {
+    "appid": "4262460",
+    "titre": "ROB RUN",
+    "sortie": "4 nov. 2026",
+    "rang": 2
+   },
+   {
+    "appid": "5527800",
+    "titre": "No Asteroids",
+    "sortie": "24 nov. 2026",
+    "rang": 3
+   },
+   {
+    "appid": "4530370",
+    "titre": "Football Manager 27",
+    "sortie": "10 nov. 2026",
+    "rang": 4
+   },
+   {
+    "appid": "2483190",
+    "titre": "Forza Horizon 6",
+    "sortie": "18 mai 2026",
+    "rang": 5
+   },
+   {
+    "appid": "1222670",
+    "titre": "The Sims™ 4",
+    "sortie": "18 juin 2020",
+    "rang": 6
+   },
+   {
+    "appid": "4356430",
+    "titre": "NBA 2K27",
+    "sortie": "3 sept. 2026",
+    "rang": 7
+   },
+   {
+    "appid": "2537590",
+    "titre": "Microsoft Flight Simulator 2024",
+    "sortie": "19 nov. 2024",
+    "rang": 8
+   },
+   {
+    "appid": "227300",
+    "titre": "Euro Truck Simulator 2",
+    "sortie": "12 oct. 2012",
+    "rang": 9
+   },
+   {
+    "appid": "1401590",
+    "titre": "Disney Dreamlight Valley",
+    "sortie": "5 déc. 2023",
+    "rang": 10
+   },
+   {
+    "appid": "311210",
+    "titre": "Call of Duty®: Black Ops III",
+    "sortie": "5 nov. 2015",
+    "rang": 11
+   },
+   {
+    "appid": "1158310",
+    "titre": "Crusader Kings III",
+    "sortie": "1 sept. 2020",
+    "rang": 12
+   },
+   {
+    "appid": "5335510",
+    "titre": "Moon Sweepers",
+    "sortie": "23 oct. 2026",
+    "rang": 13
+   },
+   {
+    "appid": "2406770",
+    "titre": "Bodycam",
+    "sortie": "7 juin 2024",
+    "rang": 14
+   },
+   {
+    "appid": "4653750",
+    "titre": "The Brave Few",
+    "sortie": "30 nov. 2026",
+    "rang": 15
+   },
+   {
+    "appid": "2399420",
+    "titre": "Le Mans Ultimate",
+    "sortie": "22 juil. 2025",
+    "rang": 16
+   },
+   {
+    "appid": "5472080",
+    "titre": "SHRED A BILLION",
+    "sortie": "24 nov. 2026",
+    "rang": 17
+   },
+   {
+    "appid": "236390",
+    "titre": "War Thunder",
+    "sortie": "15 aout 2013",
+    "rang": 18
+   },
+   {
+    "appid": "4019220",
+    "titre": "Dressmaker",
+    "sortie": "21 sept. 2026",
+    "rang": 19
+   },
+   {
+    "appid": "3059520",
+    "titre": "F1® 25",
+    "sortie": "3 juin 2026",
+    "rang": 20
+   },
+   {
+    "appid": "753640",
+    "titre": "Outer Wilds",
+    "sortie": "18 juin 2020",
+    "rang": 21
+   },
+   {
+    "appid": "4025700",
+    "titre": "Heartopia",
+    "sortie": "16 janv. 2026",
+    "rang": 22
+   },
+   {
+    "appid": "5185890",
+    "titre": "Zombies Aren't Real",
+    "sortie": "13 nov. 2026",
+    "rang": 23
+   },
+   {
+    "appid": "281990",
+    "titre": "Stellaris",
+    "sortie": "9 mai 2016",
+    "rang": 24
+   },
+   {
+    "appid": "4253570",
+    "titre": "Reshine",
+    "sortie": "26 nov. 2026",
+    "rang": 25
+   },
+   {
+    "appid": "5458210",
+    "titre": "How They Built the Pyramids",
+    "sortie": "13 nov. 2026",
+    "rang": 26
+   },
+   {
+    "appid": "3219030",
+    "titre": "Planet Zoo 2",
+    "sortie": "13 oct. 2026",
+    "rang": 27
+   },
+   {
+    "appid": "518790",
+    "titre": "theHunter: Call of the Wild™",
+    "sortie": "16 févr. 2017",
+    "rang": 28
+   },
+   {
+    "appid": "3809270",
+    "titre": "Euro Truck Simulator 2 - Coaches",
+    "sortie": "12 nov. 2026",
+    "rang": 29
+   },
+   {
+    "appid": "3164330",
+    "titre": "Infinity Nikki",
+    "sortie": "28 avr. 2025",
+    "rang": 30
+   },
+   {
+    "appid": "4954910",
+    "titre": "Scam With Your Friends",
+    "sortie": "15 oct. 2026",
+    "rang": 31
+   },
+   {
+    "appid": "252490",
+    "titre": "Rust",
+    "sortie": "8 févr. 2018",
+    "rang": 32
+   },
+   {
+    "appid": "108600",
+    "titre": "Project Zomboid",
+    "sortie": "8 nov. 2013",
+    "rang": 33
+   },
+   {
+    "appid": "1449850",
+    "titre": "Yu-Gi-Oh! Master Duel",
+    "sortie": "18 janv. 2022",
+    "rang": 34
+   },
+   {
+    "appid": "294100",
+    "titre": "RimWorld",
+    "sortie": "17 oct. 2018",
+    "rang": 35
+   },
+   {
+    "appid": "4738220",
+    "titre": "NGL Biathlon 2027",
+    "sortie": "25 nov. 2026",
+    "rang": 36
+   },
+   {
+    "appid": "570",
+    "titre": "Dota 2",
+    "sortie": "9 juil. 2013",
+    "rang": 37
+   },
+   {
+    "appid": "394360",
+    "titre": "Hearts of Iron IV",
+    "sortie": "6 juin 2016",
+    "rang": 38
+   },
+   {
+    "appid": "4264000",
+    "titre": "Orion Blue",
+    "sortie": "29 nov. 2026",
+    "rang": 39
+   },
+   {
+    "appid": "5306540",
+    "titre": "Groundwork Simulator",
+    "sortie": "22 oct. 2026",
+    "rang": 40
+   }
+  ],
+  "survie": [
+   {
+    "appid": "4262460",
+    "titre": "ROB RUN",
+    "sortie": "4 nov. 2026",
+    "rang": 1
+   },
+   {
+    "appid": "1172470",
+    "titre": "Apex Legends™",
+    "sortie": "4 nov. 2020",
+    "rang": 2
+   },
+   {
+    "appid": "1203620",
+    "titre": "Enshrouded",
+    "sortie": "15 oct. 2026",
+    "rang": 3
+   },
+   {
+    "appid": "381210",
+    "titre": "Dead by Daylight",
+    "sortie": "14 juin 2016",
+    "rang": 4
+   },
+   {
+    "appid": "1172710",
+    "titre": "Dune: Awakening",
+    "sortie": "10 juin 2025",
+    "rang": 5
+   },
+   {
+    "appid": "2531310",
+    "titre": "The Last of Us™ Part II Remastered",
+    "sortie": "3 avr. 2025",
+    "rang": 6
+   },
+   {
+    "appid": "1808500",
+    "titre": "ARC Raiders",
+    "sortie": "30 oct. 2025",
+    "rang": 7
+   },
+   {
+    "appid": "1962700",
+    "titre": "Subnautica 2",
+    "sortie": "14 mai 2026",
+    "rang": 8
+   },
+   {
+    "appid": "1888930",
+    "titre": "The Last of Us™ Part I",
+    "sortie": "28 mars 2023",
+    "rang": 9
+   },
+   {
+    "appid": "1962663",
+    "titre": "Call of Duty®: Warzone™",
+    "sortie": "16 nov. 2022",
+    "rang": 10
+   },
+   {
+    "appid": "632360",
+    "titre": "Risk of Rain 2",
+    "sortie": "11 aout 2020",
+    "rang": 11
+   },
+   {
+    "appid": "518790",
+    "titre": "theHunter: Call of the Wild™",
+    "sortie": "16 févr. 2017",
+    "rang": 12
+   },
+   {
+    "appid": "2399830",
+    "titre": "ARK: Survival Ascended",
+    "sortie": "25 oct. 2023",
+    "rang": 13
+   },
+   {
+    "appid": "252490",
+    "titre": "Rust",
+    "sortie": "8 févr. 2018",
+    "rang": 14
+   },
+   {
+    "appid": "2661300",
+    "titre": "Grounded 2",
+    "sortie": "29 juil. 2025",
+    "rang": 15
+   },
+   {
+    "appid": "108600",
+    "titre": "Project Zomboid",
+    "sortie": "8 nov. 2013",
+    "rang": 16
+   },
+   {
+    "appid": "294100",
+    "titre": "RimWorld",
+    "sortie": "17 oct. 2018",
+    "rang": 17
+   },
+   {
+    "appid": "2139460",
+    "titre": "Once Human",
+    "sortie": "9 juil. 2024",
+    "rang": 18
+   },
+   {
+    "appid": "202970",
+    "titre": "Call of Duty®: Black Ops II",
+    "sortie": "12 nov. 2012",
+    "rang": 19
+   },
+   {
+    "appid": "1259420",
+    "titre": "Days Gone",
+    "sortie": "17 mai 2021",
+    "rang": 20
+   },
+   {
+    "appid": "690830",
+    "titre": "Foundation",
+    "sortie": "31 janv. 2025",
+    "rang": 21
+   },
+   {
+    "appid": "1062090",
+    "titre": "Timberborn",
+    "sortie": "12 mars 2026",
+    "rang": 22
+   },
+   {
+    "appid": "1551980",
+    "titre": "Clive Barker's Hellraiser: Revival",
+    "sortie": "8 oct. 2026",
+    "rang": 23
+   },
+   {
+    "appid": "376210",
+    "titre": "The Isle",
+    "sortie": "1 déc. 2015",
+    "rang": 24
+   },
+   {
+    "appid": "3932890",
+    "titre": "Escape from Tarkov",
+    "sortie": "15 nov. 2025",
+    "rang": 25
+   },
+   {
+    "appid": "2958130",
+    "titre": "Jurassic World Evolution 3",
+    "sortie": "21 oct. 2025",
+    "rang": 26
+   },
+   {
+    "appid": "3333850",
+    "titre": "Arkheron",
+    "sortie": "27 nov. 2026",
+    "rang": 27
+   },
+   {
+    "appid": "212500",
+    "titre": "The Lord of the Rings Online™",
+    "sortie": "6 juin 2012",
+    "rang": 28
+   },
+   {
+    "appid": "962130",
+    "titre": "Grounded",
+    "sortie": "27 sept. 2022",
+    "rang": 29
+   },
+   {
+    "appid": "1326470",
+    "titre": "Sons Of The Forest",
+    "sortie": "22 févr. 2024",
+    "rang": 30
+   },
+   {
+    "appid": "1363080",
+    "titre": "Manor Lords",
+    "sortie": "26 avr. 2024",
+    "rang": 31
+   },
+   {
+    "appid": "3241660",
+    "titre": "R.E.P.O.",
+    "sortie": "26 févr. 2025",
+    "rang": 32
+   },
+   {
+    "appid": "440900",
+    "titre": "Conan Exiles Enhanced",
+    "sortie": "8 mai 2018",
+    "rang": 33
+   },
+   {
+    "appid": "552520",
+    "titre": "Far Cry® 5",
+    "sortie": "26 mars 2018",
+    "rang": 34
+   },
+   {
+    "appid": "1693980",
+    "titre": "Dead Space",
+    "sortie": "27 janv. 2023",
+    "rang": 35
+   },
+   {
+    "appid": "2073620",
+    "titre": "Arena Breakout: Infinite",
+    "sortie": "15 sept. 2025",
+    "rang": 36
+   },
+   {
+    "appid": "346110",
+    "titre": "ARK: Survival Evolved",
+    "sortie": "27 aout 2017",
+    "rang": 37
+   },
+   {
+    "appid": "1113120",
+    "titre": "IXION",
+    "sortie": "7 déc. 2022",
+    "rang": 38
+   },
+   {
+    "appid": "892970",
+    "titre": "Valheim",
+    "sortie": "9 sept. 2026",
+    "rang": 39
+   },
+   {
+    "appid": "1623730",
+    "titre": "Palworld",
+    "sortie": "9 juil. 2026",
+    "rang": 40
+   }
+  ],
+  "sandbox": [
+   {
+    "appid": "1174180",
+    "titre": "Red Dead Redemption 2",
+    "sortie": "5 déc. 2019",
+    "rang": 1
+   },
+   {
+    "appid": "4262460",
+    "titre": "ROB RUN",
+    "sortie": "4 nov. 2026",
+    "rang": 2
+   },
+   {
+    "appid": "3240220",
+    "titre": "Grand Theft Auto V Version améliorée",
+    "sortie": "4 mars 2025",
+    "rang": 3
+   },
+   {
+    "appid": "4530370",
+    "titre": "Football Manager 27",
+    "sortie": "10 nov. 2026",
+    "rang": 4
+   },
+   {
+    "appid": "2483190",
+    "titre": "Forza Horizon 6",
+    "sortie": "18 mai 2026",
+    "rang": 5
+   },
+   {
+    "appid": "1222670",
+    "titre": "The Sims™ 4",
+    "sortie": "18 juin 2020",
+    "rang": 6
+   },
+   {
+    "appid": "1203620",
+    "titre": "Enshrouded",
+    "sortie": "15 oct. 2026",
+    "rang": 7
+   },
+   {
+    "appid": "2537590",
+    "titre": "Microsoft Flight Simulator 2024",
+    "sortie": "19 nov. 2024",
+    "rang": 8
+   },
+   {
+    "appid": "1401590",
+    "titre": "Disney Dreamlight Valley",
+    "sortie": "5 déc. 2023",
+    "rang": 9
+   },
+   {
+    "appid": "1172710",
+    "titre": "Dune: Awakening",
+    "sortie": "10 juin 2025",
+    "rang": 10
+   },
+   {
+    "appid": "1962700",
+    "titre": "Subnautica 2",
+    "sortie": "14 mai 2026",
+    "rang": 11
+   },
+   {
+    "appid": "1158310",
+    "titre": "Crusader Kings III",
+    "sortie": "1 sept. 2020",
+    "rang": 12
+   },
+   {
+    "appid": "292030",
+    "titre": "The Witcher 3: Wild Hunt — Remastered",
+    "sortie": "18 mai 2015",
+    "rang": 13
+   },
+   {
+    "appid": "2807960",
+    "titre": "Battlefield™ 6",
+    "sortie": "10 oct. 2025",
+    "rang": 14
+   },
+   {
+    "appid": "281990",
+    "titre": "Stellaris",
+    "sortie": "9 mai 2016",
+    "rang": 15
+   },
+   {
+    "appid": "3219030",
+    "titre": "Planet Zoo 2",
+    "sortie": "13 oct. 2026",
+    "rang": 16
+   },
+   {
+    "appid": "518790",
+    "titre": "theHunter: Call of the Wild™",
+    "sortie": "16 févr. 2017",
+    "rang": 17
+   },
+   {
+    "appid": "3164330",
+    "titre": "Infinity Nikki",
+    "sortie": "28 avr. 2025",
+    "rang": 18
+   },
+   {
+    "appid": "2399830",
+    "titre": "ARK: Survival Ascended",
+    "sortie": "25 oct. 2023",
+    "rang": 19
+   },
+   {
+    "appid": "252490",
+    "titre": "Rust",
+    "sortie": "8 févr. 2018",
+    "rang": 20
+   },
+   {
+    "appid": "2661300",
+    "titre": "Grounded 2",
+    "sortie": "29 juil. 2025",
+    "rang": 21
+   },
+   {
+    "appid": "108600",
+    "titre": "Project Zomboid",
+    "sortie": "8 nov. 2013",
+    "rang": 22
+   },
+   {
+    "appid": "294100",
+    "titre": "RimWorld",
+    "sortie": "17 oct. 2018",
+    "rang": 23
+   },
+   {
+    "appid": "2139460",
+    "titre": "Once Human",
+    "sortie": "9 juil. 2024",
+    "rang": 24
+   },
+   {
+    "appid": "394360",
+    "titre": "Hearts of Iron IV",
+    "sortie": "6 juin 2016",
+    "rang": 25
+   },
+   {
+    "appid": "5306540",
+    "titre": "Groundwork Simulator",
+    "sortie": "22 oct. 2026",
+    "rang": 26
+   },
+   {
+    "appid": "690830",
+    "titre": "Foundation",
+    "sortie": "31 janv. 2025",
+    "rang": 27
+   },
+   {
+    "appid": "1062090",
+    "titre": "Timberborn",
+    "sortie": "12 mars 2026",
+    "rang": 28
+   },
+   {
+    "appid": "916440",
+    "titre": "Anno 1800",
+    "sortie": "16 avr. 2019",
+    "rang": 29
+   },
+   {
+    "appid": "4990940",
+    "titre": "PC Store Together",
+    "sortie": "24 nov. 2026",
+    "rang": 30
+   },
+   {
+    "appid": "376210",
+    "titre": "The Isle",
+    "sortie": "1 déc. 2015",
+    "rang": 31
+   },
+   {
+    "appid": "1465360",
+    "titre": "SnowRunner",
+    "sortie": "17 mai 2021",
+    "rang": 32
+   },
+   {
+    "appid": "2958130",
+    "titre": "Jurassic World Evolution 3",
+    "sortie": "21 oct. 2025",
+    "rang": 33
+   },
+   {
+    "appid": "5090170",
+    "titre": "Disney Dreamlight Valley: The Keepsake Sea",
+    "sortie": "18 nov. 2026",
+    "rang": 34
+   },
+   {
+    "appid": "582660",
+    "titre": "Black Desert",
+    "sortie": "24 mai 2017",
+    "rang": 35
+   },
+   {
+    "appid": "1659040",
+    "titre": "HITMAN World of Assassination",
+    "sortie": "20 janv. 2022",
+    "rang": 36
+   },
+   {
+    "appid": "12210",
+    "titre": "Grand Theft Auto IV: The Complete Edition",
+    "sortie": "24 mars 2020",
+    "rang": 37
+   },
+   {
+    "appid": "962130",
+    "titre": "Grounded",
+    "sortie": "27 sept. 2022",
+    "rang": 38
+   },
+   {
+    "appid": "1326470",
+    "titre": "Sons Of The Forest",
+    "sortie": "22 févr. 2024",
+    "rang": 39
+   },
+   {
+    "appid": "1363080",
+    "titre": "Manor Lords",
+    "sortie": "26 avr. 2024",
+    "rang": 40
+   }
+  ],
+  "roguelite": [
+   {
+    "appid": "2124120",
+    "titre": "SULFUR",
+    "sortie": "28 oct. 2026",
+    "rang": 1
+   },
+   {
+    "appid": "3509380",
+    "titre": "GrimKeep",
+    "sortie": "30 nov. 2026",
+    "rang": 2
+   },
+   {
+    "appid": "2904000",
+    "titre": "The Spell Brigade",
+    "sortie": "29 avr. 2026",
+    "rang": 3
+   },
+   {
+    "appid": "1145350",
+    "titre": "Hades II",
+    "sortie": "25 sept. 2025",
+    "rang": 4
+   },
+   {
+    "appid": "632360",
+    "titre": "Risk of Rain 2",
+    "sortie": "11 aout 2020",
+    "rang": 5
+   },
+   {
+    "appid": "3052450",
+    "titre": "Morimens",
+    "sortie": "1 aout 2024",
+    "rang": 6
+   },
+   {
+    "appid": "2868840",
+    "titre": "Slay the Spire 2",
+    "sortie": "5 mars 2026",
+    "rang": 7
+   },
+   {
+    "appid": "1973530",
+    "titre": "Limbus Company",
+    "sortie": "26 févr. 2023",
+    "rang": 8
+   },
+   {
+    "appid": "3891160",
+    "titre": "CRYMELIGHT",
+    "sortie": "1 déc. 2026",
+    "rang": 9
+   },
+   {
+    "appid": "1145360",
+    "titre": "Hades",
+    "sortie": "17 sept. 2020",
+    "rang": 10
+   },
+   {
+    "appid": "3784030",
+    "titre": "RACCOIN: Coin Pusher Roguelike",
+    "sortie": "31 mars 2026",
+    "rang": 11
+   },
+   {
+    "appid": "3569420",
+    "titre": "Chained Beasts",
+    "sortie": "15 oct. 2026",
+    "rang": 12
+   },
+   {
+    "appid": "3669620",
+    "titre": "Warhammer Survivors",
+    "sortie": "10 nov. 2026",
+    "rang": 13
+   },
+   {
+    "appid": "2321470",
+    "titre": "Deep Rock Galactic: Survivor",
+    "sortie": "17 sept. 2025",
+    "rang": 14
+   },
+   {
+    "appid": "1569580",
+    "titre": "Blue Prince",
+    "sortie": "10 avr. 2025",
+    "rang": 15
+   },
+   {
+    "appid": "5200620",
+    "titre": "Dungeonbound",
+    "sortie": "16 nov. 2026",
+    "rang": 16
+   },
+   {
+    "appid": "4560660",
+    "titre": "Eslabong",
+    "sortie": "24 aout 2026",
+    "rang": 17
+   },
+   {
+    "appid": "3055670",
+    "titre": "Risk of Rain 2: Hallowed Concepts",
+    "sortie": "8 oct. 2026",
+    "rang": 18
+   },
+   {
+    "appid": "1336490",
+    "titre": "Against the Storm",
+    "sortie": "8 déc. 2023",
+    "rang": 19
+   },
+   {
+    "appid": "2071280",
+    "titre": "Ravenswatch",
+    "sortie": "26 sept. 2024",
+    "rang": 20
+   },
+   {
+    "appid": "5057800",
+    "titre": "When Chests Rain Tons of Loot",
+    "sortie": "25 nov. 2026",
+    "rang": 21
+   },
+   {
+    "appid": "250900",
+    "titre": "The Binding of Isaac: Rebirth",
+    "sortie": "4 nov. 2014",
+    "rang": 22
+   },
+   {
+    "appid": "4459590",
+    "titre": "Légion du hasard - Slotbound",
+    "sortie": "12 nov. 2026",
+    "rang": 23
+   },
+   {
+    "appid": "1940340",
+    "titre": "Darkest Dungeon® II",
+    "sortie": "8 mai 2023",
+    "rang": 24
+   },
+   {
+    "appid": "2379780",
+    "titre": "Balatro",
+    "sortie": "20 févr. 2024",
+    "rang": 25
+   },
+   {
+    "appid": "3224770",
+    "titre": "Umamusume: Pretty Derby",
+    "sortie": "24 juin 2025",
+    "rang": 26
+   },
+   {
+    "appid": "1942280",
+    "titre": "Brotato",
+    "sortie": "23 juin 2023",
+    "rang": 27
+   },
+   {
+    "appid": "2781620",
+    "titre": "Risk of Rain 2: Alloyed Collective",
+    "sortie": "18 nov. 2025",
+    "rang": 28
+   },
+   {
+    "appid": "262060",
+    "titre": "Darkest Dungeon®",
+    "sortie": "19 janv. 2016",
+    "rang": 29
+   },
+   {
+    "appid": "2738490",
+    "titre": "Sol Cesto",
+    "sortie": "10 avr. 2026",
+    "rang": 30
+   },
+   {
+    "appid": "2622380",
+    "titre": "ELDEN RING NIGHTREIGN",
+    "sortie": "29 mai 2025",
+    "rang": 31
+   },
+   {
+    "appid": "1157390",
+    "titre": "King Arthur: Knight's Tale",
+    "sortie": "26 avr. 2022",
+    "rang": 32
+   },
+   {
+    "appid": "2444750",
+    "titre": "Shape of Dreams",
+    "sortie": "10 sept. 2025",
+    "rang": 33
+   },
+   {
+    "appid": "3228590",
+    "titre": "Deadzone: Rogue",
+    "sortie": "11 aout 2025",
+    "rang": 34
+   },
+   {
+    "appid": "1649240",
+    "titre": "Returnal™",
+    "sortie": "15 févr. 2023",
+    "rang": 35
+   },
+   {
+    "appid": "2605790",
+    "titre": "Deep Rock Galactic: Rogue Core",
+    "sortie": "20 mai 2026",
+    "rang": 36
+   },
+   {
+    "appid": "2781660",
+    "titre": "Dawn of Defense",
+    "sortie": "17 nov. 2026",
+    "rang": 37
+   },
+   {
+    "appid": "3856460",
+    "titre": "Cursed Words: The Word Game That Isn't",
+    "sortie": "2 avr. 2026",
+    "rang": 38
+   },
+   {
+    "appid": "1105670",
+    "titre": "The Last Spell",
+    "sortie": "9 mars 2023",
+    "rang": 39
+   },
+   {
+    "appid": "2062430",
+    "titre": "BALL x PIT",
+    "sortie": "15 oct. 2025",
+    "rang": 40
+   }
+  ],
+  "cozy": [
+   {
+    "appid": "5472080",
+    "titre": "SHRED A BILLION",
+    "sortie": "24 nov. 2026",
+    "rang": 1
+   },
+   {
+    "appid": "4019220",
+    "titre": "Dressmaker",
+    "sortie": "21 sept. 2026",
+    "rang": 2
+   },
+   {
+    "appid": "4025700",
+    "titre": "Heartopia",
+    "sortie": "16 janv. 2026",
+    "rang": 3
+   },
+   {
+    "appid": "4253570",
+    "titre": "Reshine",
+    "sortie": "26 nov. 2026",
+    "rang": 4
+   },
+   {
+    "appid": "4264000",
+    "titre": "Orion Blue",
+    "sortie": "29 nov. 2026",
+    "rang": 5
+   },
+   {
+    "appid": "5090170",
+    "titre": "Disney Dreamlight Valley: The Keepsake Sea",
+    "sortie": "18 nov. 2026",
+    "rang": 6
+   },
+   {
+    "appid": "4493130",
+    "titre": "Ski-E-O! Ski Resort Tycoon",
+    "sortie": "12 nov. 2026",
+    "rang": 7
+   },
+   {
+    "appid": "2495100",
+    "titre": "Hello Kitty Island Adventure",
+    "sortie": "30 janv. 2025",
+    "rang": 8
+   },
+   {
+    "appid": "2320980",
+    "titre": "Loftia",
+    "sortie": "3 nov. 2026",
+    "rang": 9
+   },
+   {
+    "appid": "5066090",
+    "titre": "Piece and Quiet: A Stained Glass Restoration",
+    "sortie": "27 nov. 2026",
+    "rang": 10
+   },
+   {
+    "appid": "5228920",
+    "titre": "Brick by Brick: Tidy Up the Small Town!",
+    "sortie": "15 oct. 2026",
+    "rang": 11
+   },
+   {
+    "appid": "2315050",
+    "titre": "We Were Here Tomorrow",
+    "sortie": "20 oct. 2026",
+    "rang": 12
+   },
+   {
+    "appid": "3812600",
+    "titre": "ReStory: Chill Electronics Repairs",
+    "sortie": "6 aout 2026",
+    "rang": 13
+   },
+   {
+    "appid": "4259360",
+    "titre": "Milki Delivery",
+    "sortie": "17 nov. 2026",
+    "rang": 14
+   },
+   {
+    "appid": "5133900",
+    "titre": "Can 'Em All",
+    "sortie": "30 oct. 2026",
+    "rang": 15
+   },
+   {
+    "appid": "3687090",
+    "titre": "Dice Hoarder",
+    "sortie": "13 nov. 2026",
+    "rang": 16
+   },
+   {
+    "appid": "4380490",
+    "titre": "Cat Mail Co.",
+    "sortie": "9 juil. 2026",
+    "rang": 17
+   },
+   {
+    "appid": "1677110",
+    "titre": "Lightyear Frontier",
+    "sortie": "4 nov. 2026",
+    "rang": 18
+   },
+   {
+    "appid": "4876650",
+    "titre": "Ne triez jamais par couleur",
+    "sortie": "10 nov. 2026",
+    "rang": 19
+   },
+   {
+    "appid": "1258080",
+    "titre": "Shop Titans",
+    "sortie": "5 mai 2020",
+    "rang": 20
+   },
+   {
+    "appid": "1622130",
+    "titre": "Our Life: Now & Forever",
+    "sortie": "27 nov. 2026",
+    "rang": 21
+   },
+   {
+    "appid": "3601810",
+    "titre": "Clear the Snow",
+    "sortie": "30 nov. 2026",
+    "rang": 22
+   },
+   {
+    "appid": "2198150",
+    "titre": "Tiny Glade",
+    "sortie": "23 sept. 2024",
+    "rang": 23
+   },
+   {
+    "appid": "1118520",
+    "titre": "Paralives",
+    "sortie": "25 mai 2026",
+    "rang": 24
+   },
+   {
+    "appid": "5258340",
+    "titre": "One Million Coins",
+    "sortie": "13 oct. 2026",
+    "rang": 25
+   },
+   {
+    "appid": "2325290",
+    "titre": "Sky : Enfants de la Lumière",
+    "sortie": "10 avr. 2024",
+    "rang": 26
+   },
+   {
+    "appid": "3614130",
+    "titre": "Shelves and Sorcery: Tidy Up the Enchanted Shop",
+    "sortie": "11 aout 2026",
+    "rang": 27
+   },
+   {
+    "appid": "2016460",
+    "titre": "Tales of the Shire: Un jeu Seigneur des Anneaux™",
+    "sortie": "29 juil. 2025",
+    "rang": 28
+   },
+   {
+    "appid": "3690030",
+    "titre": "The Last Gas Station",
+    "sortie": "28 avr. 2026",
+    "rang": 29
+   },
+   {
+    "appid": "3375110",
+    "titre": "Tiny Eden",
+    "sortie": "7 sept. 2026",
+    "rang": 30
+   },
+   {
+    "appid": "5035380",
+    "titre": "BALL PICKER - Clean Up the Golf Yard",
+    "sortie": "17 nov. 2026",
+    "rang": 31
+   },
+   {
+    "appid": "5569910",
+    "titre": "Paint the Town",
+    "sortie": "27 nov. 2026",
+    "rang": 32
+   },
+   {
+    "appid": "5064340",
+    "titre": "DinoBones: Tidy Up the Museum",
+    "sortie": "25 sept. 2026",
+    "rang": 33
+   },
+   {
+    "appid": "2864560",
+    "titre": "Rune Factory: Guardians of Azuma",
+    "sortie": "4 juin 2025",
+    "rang": 34
+   },
+   {
+    "appid": "2417470",
+    "titre": "Beastro",
+    "sortie": "11 juin 2026",
+    "rang": 35
+   },
+   {
+    "appid": "2113850",
+    "titre": "Spirit City: Lofi Sessions",
+    "sortie": "8 avr. 2024",
+    "rang": 36
+   },
+   {
+    "appid": "3326230",
+    "titre": "Hozy",
+    "sortie": "30 mars 2026",
+    "rang": 37
+   },
+   {
+    "appid": "1299460",
+    "titre": "Wanderstop",
+    "sortie": "11 mars 2025",
+    "rang": 38
+   },
+   {
+    "appid": "4995030",
+    "titre": "Folded Fables: Tidy Up The Dragon Hoard",
+    "sortie": "15 oct. 2026",
+    "rang": 39
+   },
+   {
+    "appid": "2321960",
+    "titre": "Spirit Crossing",
+    "sortie": "16 nov. 2026",
+    "rang": 40
+   }
+  ],
+  "ferme": [
+   {
+    "appid": "1401590",
+    "titre": "Disney Dreamlight Valley",
+    "sortie": "5 déc. 2023",
+    "rang": 1
+   },
+   {
+    "appid": "3164330",
+    "titre": "Infinity Nikki",
+    "sortie": "28 avr. 2025",
+    "rang": 2
+   },
+   {
+    "appid": "4264000",
+    "titre": "Orion Blue",
+    "sortie": "29 nov. 2026",
+    "rang": 3
+   },
+   {
+    "appid": "3727090",
+    "titre": "Horses of Hoofprint Bay",
+    "sortie": "4 nov. 2026",
+    "rang": 4
+   },
+   {
+    "appid": "1062090",
+    "titre": "Timberborn",
+    "sortie": "12 mars 2026",
+    "rang": 5
+   },
+   {
+    "appid": "2300320",
+    "titre": "Farming Simulator 25",
+    "sortie": "12 nov. 2024",
+    "rang": 6
+   },
+   {
+    "appid": "413150",
+    "titre": "Stardew Valley",
+    "sortie": "26 févr. 2016",
+    "rang": 7
+   },
+   {
+    "appid": "2320980",
+    "titre": "Loftia",
+    "sortie": "3 nov. 2026",
+    "rang": 8
+   },
+   {
+    "appid": "1677110",
+    "titre": "Lightyear Frontier",
+    "sortie": "4 nov. 2026",
+    "rang": 9
+   },
+   {
+    "appid": "1084600",
+    "titre": "My Time at Sandrock",
+    "sortie": "2 nov. 2023",
+    "rang": 10
+   },
+   {
+    "appid": "1458150",
+    "titre": "Pack d'extension Les Sims™ 4 Vie à la campagne",
+    "sortie": "22 juil. 2021",
+    "rang": 11
+   },
+   {
+    "appid": "4358690",
+    "titre": "Graveyard Keeper 2",
+    "sortie": "22 sept. 2026",
+    "rang": 12
+   },
+   {
+    "appid": "2016460",
+    "titre": "Tales of the Shire: Un jeu Seigneur des Anneaux™",
+    "sortie": "29 juil. 2025",
+    "rang": 13
+   },
+   {
+    "appid": "5160800",
+    "titre": "Find The Needle",
+    "sortie": "6 nov. 2026",
+    "rang": 14
+   },
+   {
+    "appid": "2715880",
+    "titre": "Farmer's Diary",
+    "sortie": "26 nov. 2026",
+    "rang": 15
+   },
+   {
+    "appid": "2864560",
+    "titre": "Rune Factory: Guardians of Azuma",
+    "sortie": "4 juin 2025",
+    "rang": 16
+   },
+   {
+    "appid": "3375110",
+    "titre": "Tiny Eden",
+    "sortie": "7 sept. 2026",
+    "rang": 17
+   },
+   {
+    "appid": "1248130",
+    "titre": "Farming Simulator 22",
+    "sortie": "21 nov. 2021",
+    "rang": 18
+   },
+   {
+    "appid": "1299460",
+    "titre": "Wanderstop",
+    "sortie": "11 mars 2025",
+    "rang": 19
+   },
+   {
+    "appid": "1868140",
+    "titre": "DAVE THE DIVER",
+    "sortie": "28 juin 2023",
+    "rang": 20
+   },
+   {
+    "appid": "751780",
+    "titre": "Forager",
+    "sortie": "18 avr. 2019",
+    "rang": 21
+   },
+   {
+    "appid": "2142790",
+    "titre": "Fields of Mistria",
+    "sortie": "5 aout 2026",
+    "rang": 22
+   },
+   {
+    "appid": "1488490",
+    "titre": "Nivalis Nights",
+    "sortie": "29 sept. 2026",
+    "rang": 23
+   },
+   {
+    "appid": "1119730",
+    "titre": "Ranch Simulator: Build, Hunt, Farm",
+    "sortie": "3 nov. 2023",
+    "rang": 24
+   },
+   {
+    "appid": "3259120",
+    "titre": "Disney Dreamlight Valley: The Storybook Vale",
+    "sortie": "20 nov. 2024",
+    "rang": 25
+   },
+   {
+    "appid": "2060160",
+    "titre": "The Farmer Was Replaced",
+    "sortie": "10 oct. 2025",
+    "rang": 26
+   },
+   {
+    "appid": "1121640",
+    "titre": "The Wandering Village",
+    "sortie": "17 juil. 2025",
+    "rang": 27
+   },
+   {
+    "appid": "1139980",
+    "titre": "Travellers Rest",
+    "sortie": "28 juil. 2020",
+    "rang": 28
+   },
+   {
+    "appid": "3979530",
+    "titre": "Disney Dreamlight Valley: Wishblossom Ranch — Édition Deluxe",
+    "sortie": "19 nov. 2025",
+    "rang": 29
+   },
+   {
+    "appid": "3370870",
+    "titre": "Berry Bury Berry",
+    "sortie": "29 janv. 2026",
+    "rang": 30
+   },
+   {
+    "appid": "2418520",
+    "titre": "Farm Together 2",
+    "sortie": "30 mai 2025",
+    "rang": 31
+   },
+   {
+    "appid": "2340520",
+    "titre": "Tales of Seikyu",
+    "sortie": "11 juin 2026",
+    "rang": 32
+   },
+   {
+    "appid": "2707930",
+    "titre": "Palia",
+    "sortie": "25 mars 2024",
+    "rang": 33
+   },
+   {
+    "appid": "1094780",
+    "titre": "Fisher Online",
+    "sortie": "27 oct. 2019",
+    "rang": 34
+   },
+   {
+    "appid": "972660",
+    "titre": "Spiritfarer®: édition Farewell",
+    "sortie": "18 aout 2020",
+    "rang": 35
+   },
+   {
+    "appid": "4394810",
+    "titre": "DAVE THE DIVER - In the Jungle Content Pack",
+    "sortie": "18 juin 2026",
+    "rang": 36
+   },
+   {
+    "appid": "1658150",
+    "titre": "Moonstone Island",
+    "sortie": "20 sept. 2023",
+    "rang": 37
+   },
+   {
+    "appid": "3831210",
+    "titre": "Lawn Mowing Simulator 2",
+    "sortie": "23 sept. 2026",
+    "rang": 38
+   },
+   {
+    "appid": "2009350",
+    "titre": "Out of Ore",
+    "sortie": "31 oct. 2022",
+    "rang": 39
+   },
+   {
+    "appid": "758870",
+    "titre": "Kynseed",
+    "sortie": "6 déc. 2022",
+    "rang": 40
+   }
+  ]
+ }
+}
