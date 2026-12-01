@@ -1,0 +1,45 @@
+name: Collecte des données
+
+on:
+  schedule:
+    # le 1er (relevé mensuel complet) et le 15 (sorties seules), vers 5h heure de Paris
+    - cron: "17 4 1,15 * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "mensuel (tout) ou sorties"
+        default: sorties
+        type: choice
+        options: [sorties, mensuel]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collecte
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Choix du mode
+        id: mode
+        run: |
+          if [ -n "${{ inputs.mode }}" ]; then echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT";
+          elif [ "$(date -u +%d)" = "01" ]; then echo "mode=mensuel" >> "$GITHUB_OUTPUT";
+          else echo "mode=sorties" >> "$GITHUB_OUTPUT"; fi
+      - name: Collecte
+        run: python collecte.py ${{ steps.mode.outputs.mode }}
+      - name: Enregistrer
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Collecte ${{ steps.mode.outputs.mode }} du $(date -u +%F)"
+          git push

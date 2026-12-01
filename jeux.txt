@@ -1,0 +1,180 @@
+# Jeux suivis (nom exact de la catégorie Twitch), un par ligne
+RimWorld
+Timberborn
+Going Medieval
+Space Haven
+Oxygen Not Included
+Against the Storm
+Frostpunk 2
+Manor Lords
+Dwarf Fortress
+Factorio
+Project Zomboid
+Kenshi
+Planet Zoo 2
+Two Point Museum
+Schedule I
+Ball x Pit
+9 Kings
+Brotato
+Megabonk
+Mewgenics
+Slay the Spire II
+Balatro
+Hades II
+Cult of the Lamb
+PEAK
+Hull Rupture
+Ratatan
+Dice Have No Eyes
+Vampire Survivors
+Deep Rock Galactic: Survivor
+Hollow Knight: Silksong
+Satisfactory
+Stardew Valley
+Minecraft
+Hytale
+Escape from Duckov
+Necesse
+Core Keeper
+Songs of Syx
+GeoGuessr
+Monster Train 2
+Warhammer Survivors
+Below the Stone
+Wall World Strategy
+Dark Rail
+Blacksmith Master
+Farthest Frontier
+Moon Sweepers
+Noble Fates
+Malignus
+Pax Autocratica
+Wild West Pioneers
+Foundation
+ASKA
+Soulmask
+The Universim
+Transport Fever 3
+Anno 117: Pax Romana
+How They Built the Pyramids
+Lightyear Frontier
+Main Sequence
+Planet Crafter
+Graveyard Keeper II
+Sovereign Tower
+Dressmaker
+Ski-E-O! Ski Resort Tycoon
+Trafficity
+Thronefall
+Planet Coaster 2
+Cities: Skylines II
+Crusader Kings III
+Stellaris
+Here Comes the Horde
+Chop Chop Inc.
+Mycelarium
+The Farmer Was Replaced
+Shipping Store Simulator 2037
+Zombies Aren't Real
+Milki Delivery
+The Last Gas Station
+Probably Stolen
+Paralives
+Tiny Glade
+Solarpunk
+Fields of Mistria
+Coral Island
+Enshrouded
+Subnautica 2
+Palworld
+Sons of the Forest
+Raft
+ROB RUN
+Lord of Undead
+BitCraft Online
+Blue Prince
+Deep Rock Galactic: Rogue Core
+Dungeonbound
+KORRIDOR
+Slotbound
+Trust Your Gut
+Go Next!
+Dwarves: Glory, Death and Loot
+Shape of Dreams
+Mechabellum
+Dawn of Defense
+For The King II
+R.E.P.O.
+Dice Hoarder
+Never Sort By Color
+We Were Here Tomorrow
+Can 'Em All
+Euro Truck Simulator 2
+Farming Simulator 25
+Lethal Company
+The Sims 4
+Disney Dreamlight Valley
+Valheim
+Terraria
+Don't Starve Together
+Kingdom Two Crowns
+Frostpunk
+Prison Architect
+Banished
+Wand & Order: Tidy up the magic shop!
+CRACK
+Highways & Co.
+Russian Fishing 4
+theHunter: Call of the Wild
+Horses of Hoofprint Bay
+Find The Needle
+Potato Please
+Loftia
+Brick by Brick: Tidy Up the Small Town!
+We March as One
+Farm & Feast
+Spirit Crossing
+Incremental Traffic
+The Witch's Bakery
+DREADMOOR
+System Arrival
+Rip It! Card Collector
+Message From Aliens
+GRAVHOUNDS
+Theos: Cities Of Myth
+Annihilated
+Geoplanetical
+Pionero Capital
+Chained Beasts
+Nomad Drive
+Rocket Scrapyard
+Sol One
+Heartopia
+Order of the Sinking Star
+One Million Coins
+Agromatic
+Drawquarium
+PAO PAO
+Casualties: Unknown
+Cozy Game Restoration
+REKA
+SULFUR
+Invokyr
+Beekeeper Simulator
+County of Fortune
+Code Market
+Wizdom Academy
+Farmer's Diary
+A Thousand Cloys
+MeowFactory
+Rekindled
+Internet Cafe 98
+Reshine
+PC Store Together
+Piece and Quiet: A Stained Glass Restoration
+HOOD
+Witchkeeping
+Round and Round Inc.
+SHRED A BILLION
+No Asteroids
