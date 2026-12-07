@@ -13,7 +13,7 @@ Il faut Node.js 18 ou plus. Dans ce dossier :
 1. Écrire un fichier `semaine.json` (modèle : `exemple-semaine.json`) :
    - `lundi` : le lundi de la semaine (AAAA-MM-JJ) ;
    - `lives` : un objet par live, avec `date`, `heure` (HH:MM, heure de début) et `jeu` ;
-   - facultatif par live : `appid` (numéro Steam, plus fiable que la recherche par nom) ou `image` (chemin d'une image paysage locale) ;
+   - facultatif par live : `avec` (pseudo d'un invité, affiché « avec pseudo » après le jeu, dans la couleur de l'heure) ; `appid` (numéro Steam, plus fiable que la recherche par nom) ou `image` (chemin d'une image paysage locale) ;
    - facultatif : `repos: true` pour afficher aussi les jours sans live, `objet_reine: "miel"` au lieu du doudou.
 2. Lancer :
 

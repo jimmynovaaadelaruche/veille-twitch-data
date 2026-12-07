@@ -209,7 +209,13 @@ window.vjDessinerVisuel = (avecImages) => {
       const hh = (t) => t.replace(/^0?(\d+):(\d\d)$/, (m, a, b) => a + 'h' + (b === '00' ? '' : b));
       x.fillStyle = P.acc; x.beginPath(); x.moveTo(tx, ry + 36); x.lineTo(tx + 16, ry + 47); x.lineTo(tx, ry + 58); x.closePath(); x.fill();
       x.font = '800 52px ' + F; x.fillStyle = P.txt; x.fillText(r.heure ? hh(r.heure) : '—', tx + 34, ry + 66);
-      const t = ajuste(jeu || r.titre || r.type, tmax, 26, 16, '400'); x.fillStyle = P.acc; x.fillText(t, tx, ry + 106);
+      // Collab facultative : champ "avec" (pseudo), écrit après le jeu dans la couleur de l'heure.
+      const base = jeu || r.titre || r.type, avec = r.avec ? ' avec ' + r.avec : '';
+      const t = ajuste(base + avec, tmax, 26, 16, '400');
+      if (avec && t === base + avec) {
+        x.fillStyle = P.acc; x.fillText(base, tx, ry + 106);
+        x.fillStyle = P.txt; x.fillText(avec, tx + x.measureText(base).width, ry + 106);
+      } else { x.fillStyle = P.acc; x.fillText(t, tx, ry + 106); }
     });
     Y += h + 26;
   });
