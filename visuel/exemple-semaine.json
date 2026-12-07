@@ -1,0 +1,15 @@
+{
+  "lundi": "2026-12-07",
+  "repos": false,
+  "objet_reine": "doudou",
+  "lives": [
+    { "date": "2026-12-08", "heure": "16:00", "jeu": "How They Built the Pyramids" },
+    { "date": "2026-12-09", "heure": "17:30", "jeu": "Probably Stolen", "appid": "4348910" },
+    { "date": "2026-12-10", "heure": "17:30", "jeu": "Citystate Metropolis" },
+    { "date": "2026-12-11", "heure": "17:30", "jeu": "Citystate Metropolis" },
+    { "date": "2026-12-12", "heure": "12:00", "jeu": "Transport Fever 3" },
+    { "date": "2026-12-12", "heure": "16:00", "jeu": "Citystate Metropolis" },
+    { "date": "2026-12-13", "heure": "12:00", "jeu": "theHunter: Call of the Wild" },
+    { "date": "2026-12-13", "heure": "15:00", "jeu": "Planet Zoo 2" }
+  ]
+}

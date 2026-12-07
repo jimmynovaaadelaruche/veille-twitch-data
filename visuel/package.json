@@ -1,0 +1,6 @@
+{
+  "name": "planning-visuel",
+  "private": true,
+  "description": "Visuel Discord du planning de la semaine (style Session)",
+  "dependencies": { "@napi-rs/canvas": "^1.2.0" }
+}
