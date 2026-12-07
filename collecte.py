@@ -180,6 +180,62 @@ def sorties():
         sys.exit("Aucune sortie trouvée : la recherche Steam a sans doute changé")
 
 
+def nom_twitch(n):
+    n = re.sub(r"[™®©]", "", n).strip()
+    return n
+
+
+def tendances():
+    """Vue large : ce qui se vend et se joue sur Steam en ce moment, avec l'audience Twitch."""
+    jeux = {}
+    def ajoute(appid, titre, source, rang):
+        j = jeux.setdefault(str(appid), {"appid": str(appid), "titre": titre, "sources": {}})
+        if titre and not j["titre"]:
+            j["titre"] = titre
+        j["sources"][source] = min(rang, j["sources"].get(source, 999))
+    for start in (0, 50):
+        for r in steam_recherche("", "topsellers", start, 50):
+            ajoute(r["appid"], r["titre"], "ventes", r["rang"])
+    for r in steam_recherche("", "popularnew", 0, 50):
+        ajoute(r["appid"], r["titre"], "nouveautes", r["rang"])
+    code, txt = get("https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/")
+    if code == 200:
+        for i, r in enumerate(json.loads(txt).get("response", {}).get("ranks", [])[:100]):
+            ajoute(r["appid"], "", "joues", r.get("rank", i + 1))
+    print(len(jeux), "jeux Steam candidats")
+    for appid, j in jeux.items():
+        code, txt = get("https://store.steampowered.com/api/appdetails?appids=" + appid + "&l=french&cc=fr")
+        time.sleep(1.6)
+        try:
+            d = json.loads(txt)[appid]["data"] if code == 200 else {}
+        except (ValueError, KeyError, TypeError):
+            d = {}
+        j["titre"] = j["titre"] or d.get("name", "")
+        j["type"] = d.get("type", "")
+        j["genres"] = [g.get("description", "") for g in d.get("genres", [])]
+        j["sortie"] = (d.get("release_date") or {}).get("date", "")
+        j["gratuit"] = d.get("is_free", False)
+    rows = []
+    for appid, j in jeux.items():
+        if not j["titre"] or j.get("type") not in ("game", ""):
+            continue
+        n = nom_twitch(j["titre"])
+        s = twitch_jeu(n)
+        if s is None and (" - " in n or ": " in n):
+            n2 = re.split(r" - |: ", n)[0]
+            s2 = twitch_jeu(n2)
+            if s2:
+                n, s = n2, s2
+        if not s or "erreur" in s:
+            continue
+        rows.append({"jeu": n, "appid": appid, "steam": j["titre"], "genres": j["genres"], "sortie": j["sortie"],
+                     "gratuit": j["gratuit"], "sources": j["sources"], **s})
+    rows.sort(key=lambda r: -(r["avg_viewers"] or 0))
+    out = {"date": dt.date.today().isoformat(), "rows": rows}
+    Path(DATA / "tendances.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(len(rows), "jeux avec stats Twitch")
+
+
 def test():
     for nom in ("RimWorld", "Probably Stolen", "Blacksmith Master"):
         print(nom, twitch_jeu(nom))
@@ -194,3 +250,5 @@ if __name__ == "__main__":
         mensuel()
     if mode in ("sorties", "tout", "mensuel"):
         sorties()
+    if mode in ("tendances", "tout", "mensuel"):
+        tendances()
