@@ -1,0 +1,2532 @@
+{
+ "date": "2026-12-07",
+ "rows": [
+  {
+   "jeu": "Dota 2",
+   "appid": "570",
+   "steam": "Dota 2",
+   "genres": [
+    "Action",
+    "Stratégie",
+    "Free-to-play"
+   ],
+   "sortie": "9 juil. 2013",
+   "gratuit": true,
+   "sources": {
+    "ventes": 64,
+    "nouveautes": 29,
+    "joues": 2
+   },
+   "avg_viewers": 49935,
+   "avg_channels": 1012,
+   "rank": 8
+  },
+  {
+   "jeu": "ROB RUN",
+   "appid": "4262460",
+   "steam": "ROB RUN",
+   "genres": [
+    "Action",
+    "Massivement multijoueur",
+    "RPG",
+    "Simulation",
+    "Free-to-play",
+    "Accès anticipé"
+   ],
+   "sortie": "4 nov. 2026",
+   "gratuit": true,
+   "sources": {
+    "ventes": 1,
+    "nouveautes": 5,
+    "joues": 5
+   },
+   "avg_viewers": 47933,
+   "avg_channels": 1015,
+   "rank": 10
+  },
+  {
+   "jeu": "Dead by Daylight",
+   "appid": "381210",
+   "steam": "Dead by Daylight",
+   "genres": [
+    "Action"
+   ],
+   "sortie": "14 juin 2016",
+   "gratuit": false,
+   "sources": {
+    "ventes": 26,
+    "nouveautes": 18,
+    "joues": 17
+   },
+   "avg_viewers": 20525,
+   "avg_channels": 1392,
+   "rank": 14
+  },
+  {
+   "jeu": "World of Tanks",
+   "appid": "1407200",
+   "steam": "World of Tanks",
+   "genres": [
+    "Action",
+    "Massivement multijoueur",
+    "Simulation",
+    "Free-to-play"
+   ],
+   "sortie": "28 avr. 2021",
+   "gratuit": true,
+   "sources": {
+    "ventes": 30,
+    "nouveautes": 27
+   },
+   "avg_viewers": 18598,
+   "avg_channels": 174,
+   "rank": 19
+  },
+  {
+   "jeu": "Deadlock",
+   "appid": "1422450",
+   "steam": "Deadlock",
+   "genres": [
+    "Action"
+   ],
+   "sortie": "À déterminer",
+   "gratuit": false,
+   "sources": {
+    "joues": 6
+   },
+   "avg_viewers": 16917,
+   "avg_channels": 734,
+   "rank": 23
+  },
+  {
+   "jeu": "Marvel Rivals",
+   "appid": "2767030",
+   "steam": "Marvel Rivals",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Occasionnel",
+    "Massivement multijoueur",
+    "Course automobile",
+    "RPG",
+    "Stratégie",
+    "Free-to-play"
+   ],
+   "sortie": "5 déc. 2024",
+   "gratuit": true,
+   "sources": {
+    "ventes": 31,
+    "nouveautes": 23,
+    "joues": 15
+   },
+   "avg_viewers": 16728,
+   "avg_channels": 982,
+   "rank": 21
+  },
+  {
+   "jeu": "Apex Legends",
+   "appid": "1172470",
+   "steam": "Apex Legends™",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Free-to-play"
+   ],
+   "sortie": "4 nov. 2020",
+   "gratuit": true,
+   "sources": {
+    "ventes": 14,
+    "nouveautes": 9,
+    "joues": 7
+   },
+   "avg_viewers": 15941,
+   "avg_channels": 1472,
+   "rank": 20
+  },
+  {
+   "jeu": "Call of Duty: Modern Warfare 4",
+   "appid": "4435490",
+   "steam": "Call of Duty®: Modern Warfare® 4",
+   "genres": [
+    "Action"
+   ],
+   "sortie": "22 oct. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 22,
+    "nouveautes": 14
+   },
+   "avg_viewers": 13751,
+   "avg_channels": 903,
+   "rank": 26
+  },
+  {
+   "jeu": "EA SPORTS FC 27",
+   "appid": "4080220",
+   "steam": "EA SPORTS FC™ 27",
+   "genres": [
+    "Simulation",
+    "Sport"
+   ],
+   "sortie": "24 sept. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 11,
+    "nouveautes": 7,
+    "joues": 31
+   },
+   "avg_viewers": 13092,
+   "avg_channels": 613,
+   "rank": 28
+  },
+  {
+   "jeu": "Call of Duty: Warzone",
+   "appid": "1962663",
+   "steam": "Call of Duty®: Warzone™",
+   "genres": [
+    "Action",
+    "Free-to-play"
+   ],
+   "sortie": "16 nov. 2022",
+   "gratuit": true,
+   "sources": {
+    "ventes": 34
+   },
+   "avg_viewers": 12131,
+   "avg_channels": 1109,
+   "rank": 27
+  },
+  {
+   "jeu": "Rust",
+   "appid": "252490",
+   "steam": "Rust",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Indépendant",
+    "Massivement multijoueur",
+    "RPG"
+   ],
+   "sortie": "8 févr. 2018",
+   "gratuit": false,
+   "sources": {
+    "ventes": 46,
+    "nouveautes": 35,
+    "joues": 20
+   },
+   "avg_viewers": 11011,
+   "avg_channels": 220,
+   "rank": 31
+  },
+  {
+   "jeu": "AION 2",
+   "appid": "3393110",
+   "steam": "AION 2",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Massivement multijoueur",
+    "RPG",
+    "Free-to-play"
+   ],
+   "sortie": "5 oct. 2026",
+   "gratuit": true,
+   "sources": {
+    "ventes": 4,
+    "nouveautes": 6,
+    "joues": 38
+   },
+   "avg_viewers": 10709,
+   "avg_channels": 309,
+   "rank": 32
+  },
+  {
+   "jeu": "Warhammer 40,000: Dawn of War IV",
+   "appid": "2272360",
+   "steam": "Warhammer 40,000: Dawn of War IV",
+   "genres": [
+    "Action",
+    "Stratégie"
+   ],
+   "sortie": "3 déc. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 2,
+    "nouveautes": 2,
+    "joues": 28
+   },
+   "avg_viewers": 10634,
+   "avg_channels": 177,
+   "rank": 33
+  },
+  {
+   "jeu": "Escape from Tarkov",
+   "appid": "3932890",
+   "steam": "Escape from Tarkov",
+   "genres": [
+    "Action",
+    "Massivement multijoueur",
+    "RPG",
+    "Simulation"
+   ],
+   "sortie": "15 nov. 2025",
+   "gratuit": false,
+   "sources": {
+    "ventes": 97
+   },
+   "avg_viewers": 8244,
+   "avg_channels": 335,
+   "rank": 37
+  },
+  {
+   "jeu": "Path of Exile 2",
+   "appid": "2694490",
+   "steam": "Path of Exile 2",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Massivement multijoueur",
+    "RPG",
+    "Accès anticipé"
+   ],
+   "sortie": "6 déc. 2024",
+   "gratuit": false,
+   "sources": {
+    "ventes": 27,
+    "nouveautes": 33,
+    "joues": 94
+   },
+   "avg_viewers": 7841,
+   "avg_channels": 96,
+   "rank": 45
+  },
+  {
+   "jeu": "PUBG: BATTLEGROUNDS",
+   "appid": "578080",
+   "steam": "PUBG: BATTLEGROUNDS",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Massivement multijoueur",
+    "Free-to-play"
+   ],
+   "sortie": "21 déc. 2017",
+   "gratuit": true,
+   "sources": {
+    "joues": 3
+   },
+   "avg_viewers": 7474,
+   "avg_channels": 372,
+   "rank": 42
+  },
+  {
+   "jeu": "Street Fighter 6",
+   "appid": "1364780",
+   "steam": "Street Fighter™ 6",
+   "genres": [
+    "Action",
+    "Aventure"
+   ],
+   "sortie": "1 juin 2023",
+   "gratuit": false,
+   "sources": {
+    "joues": 69
+   },
+   "avg_viewers": 7032,
+   "avg_channels": 142,
+   "rank": 49
+  },
+  {
+   "jeu": "Rocket League",
+   "appid": "252950",
+   "steam": "Rocket League®",
+   "genres": [
+    "Action",
+    "Indépendant",
+    "Course automobile",
+    "Sport"
+   ],
+   "sortie": "6 juil. 2015",
+   "gratuit": false,
+   "sources": {
+    "joues": 48
+   },
+   "avg_viewers": 6894,
+   "avg_channels": 758,
+   "rank": 39
+  },
+  {
+   "jeu": "ELDEN RING",
+   "appid": "1245620",
+   "steam": "ELDEN RING",
+   "genres": [
+    "Action",
+    "RPG"
+   ],
+   "sortie": "24 févr. 2022",
+   "gratuit": false,
+   "sources": {
+    "ventes": 88,
+    "joues": 56
+   },
+   "avg_viewers": 6847,
+   "avg_channels": 246,
+   "rank": 48
+  },
+  {
+   "jeu": "ARC Raiders",
+   "appid": "1808500",
+   "steam": "ARC Raiders",
+   "genres": [
+    "Action"
+   ],
+   "sortie": "30 oct. 2025",
+   "gratuit": false,
+   "sources": {
+    "joues": 45
+   },
+   "avg_viewers": 6664,
+   "avg_channels": 592,
+   "rank": 46
+  },
+  {
+   "jeu": "FINAL FANTASY XIV Online",
+   "appid": "39210",
+   "steam": "FINAL FANTASY XIV Online",
+   "genres": [
+    "Massivement multijoueur",
+    "RPG"
+   ],
+   "sortie": "18 févr. 2014",
+   "gratuit": false,
+   "sources": {
+    "ventes": 48,
+    "nouveautes": 37
+   },
+   "avg_viewers": 4468,
+   "avg_channels": 292,
+   "rank": 57
+  },
+  {
+   "jeu": "VRChat",
+   "appid": "438100",
+   "steam": "VRChat",
+   "genres": [
+    "Aventure",
+    "Occasionnel",
+    "Massivement multijoueur",
+    "Simulation",
+    "Sport",
+    "Free-to-play",
+    "Accès anticipé"
+   ],
+   "sortie": "1 févr. 2017",
+   "gratuit": true,
+   "sources": {
+    "joues": 29
+   },
+   "avg_viewers": 4196,
+   "avg_channels": 98,
+   "rank": 61
+  },
+  {
+   "jeu": "Rayman Legends Retold",
+   "appid": "4084710",
+   "steam": "Rayman Legends Retold",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Occasionnel"
+   ],
+   "sortie": "3 déc. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 9,
+    "nouveautes": 17
+   },
+   "avg_viewers": 4062,
+   "avg_channels": 85,
+   "rank": 85
+  },
+  {
+   "jeu": "Quadrillion Carrots",
+   "appid": "5152560",
+   "steam": "Quadrillion Carrots",
+   "genres": [
+    "Occasionnel",
+    "Indépendant",
+    "Simulation"
+   ],
+   "sortie": "3 déc. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 84
+   },
+   "avg_viewers": 4021,
+   "avg_channels": 22,
+   "rank": 90
+  },
+  {
+   "jeu": "Arena Breakout: Infinite",
+   "appid": "2073620",
+   "steam": "Arena Breakout: Infinite",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Massivement multijoueur",
+    "RPG",
+    "Stratégie",
+    "Free-to-play"
+   ],
+   "sortie": "15 sept. 2025",
+   "gratuit": true,
+   "sources": {
+    "joues": 93
+   },
+   "avg_viewers": 3705,
+   "avg_channels": 175,
+   "rank": 65
+  },
+  {
+   "jeu": "Zenless Zone Zero",
+   "appid": "4162040",
+   "steam": "Zenless Zone Zero",
+   "genres": [
+    "Action",
+    "Aventure",
+    "RPG",
+    "Free-to-play"
+   ],
+   "sortie": "16 juin 2026",
+   "gratuit": true,
+   "sources": {
+    "ventes": 96,
+    "joues": 77
+   },
+   "avg_viewers": 3142,
+   "avg_channels": 209,
+   "rank": 74
+  },
+  {
+   "jeu": "DayZ",
+   "appid": "221100",
+   "steam": "DayZ",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Massivement multijoueur"
+   ],
+   "sortie": "13 déc. 2018",
+   "gratuit": false,
+   "sources": {
+    "ventes": 90,
+    "joues": 79
+   },
+   "avg_viewers": 3141,
+   "avg_channels": 175,
+   "rank": 75
+  },
+  {
+   "jeu": "Queen's Domain",
+   "appid": "1799840",
+   "steam": "Queen's Domain",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Indépendant",
+    "RPG"
+   ],
+   "sortie": "30 oct. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 10,
+    "nouveautes": 8
+   },
+   "avg_viewers": 3044,
+   "avg_channels": 62,
+   "rank": 81
+  },
+  {
+   "jeu": "Once Human",
+   "appid": "2139460",
+   "steam": "Once Human",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Occasionnel",
+    "Massivement multijoueur",
+    "Course automobile",
+    "RPG",
+    "Simulation",
+    "Stratégie",
+    "Free-to-play"
+   ],
+   "sortie": "9 juil. 2024",
+   "gratuit": true,
+   "sources": {
+    "ventes": 85,
+    "nouveautes": 49
+   },
+   "avg_viewers": 3009,
+   "avg_channels": 140,
+   "rank": 79
+  },
+  {
+   "jeu": "Subnautica 2",
+   "appid": "1962700",
+   "steam": "Subnautica 2",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Accès anticipé"
+   ],
+   "sortie": "14 mai 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 38,
+    "nouveautes": 38,
+    "joues": 62
+   },
+   "avg_viewers": 2796,
+   "avg_channels": 132,
+   "rank": 82
+  },
+  {
+   "jeu": "NBA 2K27",
+   "appid": "4356430",
+   "steam": "NBA 2K27",
+   "genres": [
+    "Sport"
+   ],
+   "sortie": "3 sept. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 76
+   },
+   "avg_viewers": 2559,
+   "avg_channels": 634,
+   "rank": 69
+  },
+  {
+   "jeu": "How They Built the Pyramids",
+   "appid": "5458210",
+   "steam": "How They Built the Pyramids",
+   "genres": [
+    "Occasionnel",
+    "Indépendant",
+    "Simulation"
+   ],
+   "sortie": "13 nov. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 78
+   },
+   "avg_viewers": 2401,
+   "avg_channels": 17,
+   "rank": 96
+  },
+  {
+   "jeu": "WARDOGS",
+   "appid": "1867240",
+   "steam": "WARDOGS",
+   "genres": [
+    "Action",
+    "Indépendant",
+    "Massivement multijoueur",
+    "Simulation",
+    "Accès anticipé"
+   ],
+   "sortie": "10 sept. 2026",
+   "gratuit": false,
+   "sources": {
+    "joues": 41
+   },
+   "avg_viewers": 2396,
+   "avg_channels": 231,
+   "rank": 88
+  },
+  {
+   "jeu": "Lost Bitcoin",
+   "appid": "5427110",
+   "steam": "Lost Bitcoin",
+   "genres": [
+    "Occasionnel",
+    "Indépendant",
+    "Simulation"
+   ],
+   "sortie": "4 déc. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 25
+   },
+   "avg_viewers": 2336,
+   "avg_channels": 43,
+   "rank": 202
+  },
+  {
+   "jeu": "Project Zomboid",
+   "appid": "108600",
+   "steam": "Project Zomboid",
+   "genres": [
+    "Indépendant",
+    "RPG",
+    "Simulation",
+    "Accès anticipé"
+   ],
+   "sortie": "8 nov. 2013",
+   "gratuit": false,
+   "sources": {
+    "joues": 44
+   },
+   "avg_viewers": 2277,
+   "avg_channels": 119,
+   "rank": 94
+  },
+  {
+   "jeu": "Phantom Blade Zero",
+   "appid": "4115450",
+   "steam": "Phantom Blade Zero",
+   "genres": [
+    "Action",
+    "RPG"
+   ],
+   "sortie": "28 oct. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 69,
+    "nouveautes": 31,
+    "joues": 21
+   },
+   "avg_viewers": 2129,
+   "avg_channels": 231,
+   "rank": 92
+  },
+  {
+   "jeu": "No Asteroids",
+   "appid": "5527800",
+   "steam": "No Asteroids",
+   "genres": [
+    "Occasionnel",
+    "Indépendant",
+    "Simulation"
+   ],
+   "sortie": "24 nov. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 43,
+    "nouveautes": 39
+   },
+   "avg_viewers": 1957,
+   "avg_channels": 32,
+   "rank": 109
+  },
+  {
+   "jeu": "Hollow Knight: Silksong",
+   "appid": "1030300",
+   "steam": "Hollow Knight: Silksong",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Indépendant"
+   ],
+   "sortie": "4 sept. 2025",
+   "gratuit": false,
+   "sources": {
+    "joues": 75
+   },
+   "avg_viewers": 1952,
+   "avg_channels": 125,
+   "rank": 103
+  },
+  {
+   "jeu": "Cyberpunk 2077",
+   "appid": "1091500",
+   "steam": "Cyberpunk 2077",
+   "genres": [
+    "RPG"
+   ],
+   "sortie": "9 déc. 2020",
+   "gratuit": false,
+   "sources": {
+    "ventes": 3,
+    "nouveautes": 1,
+    "joues": 14
+   },
+   "avg_viewers": 1937,
+   "avg_channels": 222,
+   "rank": 97
+  },
+  {
+   "jeu": "Hunt: Showdown 1896",
+   "appid": "594650",
+   "steam": "Hunt: Showdown 1896",
+   "genres": [
+    "Action"
+   ],
+   "sortie": "27 aout 2019",
+   "gratuit": false,
+   "sources": {
+    "joues": 73
+   },
+   "avg_viewers": 1920,
+   "avg_channels": 170,
+   "rank": 101
+  },
+  {
+   "jeu": "Warframe",
+   "appid": "230410",
+   "steam": "Warframe",
+   "genres": [
+    "Action",
+    "RPG",
+    "Free-to-play"
+   ],
+   "sortie": "25 mars 2013",
+   "gratuit": true,
+   "sources": {
+    "ventes": 18,
+    "nouveautes": 11,
+    "joues": 22
+   },
+   "avg_viewers": 1916,
+   "avg_channels": 208,
+   "rank": 98
+  },
+  {
+   "jeu": "SCRAPSCRAP",
+   "appid": "5279840",
+   "steam": "SCRAPSCRAP",
+   "genres": [
+    "Simulation"
+   ],
+   "sortie": "1 déc. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 36
+   },
+   "avg_viewers": 1862,
+   "avg_channels": 18,
+   "rank": 137
+  },
+  {
+   "jeu": "World of Warships",
+   "appid": "552990",
+   "steam": "World of Warships",
+   "genres": [
+    "Action",
+    "Occasionnel",
+    "Massivement multijoueur",
+    "RPG",
+    "Simulation",
+    "Sport",
+    "Stratégie",
+    "Free-to-play"
+   ],
+   "sortie": "15 nov. 2017",
+   "gratuit": true,
+   "sources": {
+    "ventes": 40,
+    "nouveautes": 41,
+    "joues": 100
+   },
+   "avg_viewers": 1712,
+   "avg_channels": 40,
+   "rank": 116
+  },
+  {
+   "jeu": "Age of Empires II",
+   "appid": "813780",
+   "steam": "Age of Empires II: Definitive Edition",
+   "genres": [
+    "Stratégie"
+   ],
+   "sortie": "14 nov. 2019",
+   "gratuit": false,
+   "sources": {
+    "joues": 85
+   },
+   "avg_viewers": 1665,
+   "avg_channels": 35,
+   "rank": 119
+  },
+  {
+   "jeu": "Planet Zoo 2",
+   "appid": "3219030",
+   "steam": "Planet Zoo 2",
+   "genres": [
+    "Simulation",
+    "Stratégie"
+   ],
+   "sortie": "13 oct. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 33,
+    "nouveautes": 26
+   },
+   "avg_viewers": 1638,
+   "avg_channels": 17,
+   "rank": 123
+  },
+  {
+   "jeu": "Phasmophobia",
+   "appid": "739630",
+   "steam": "Phasmophobia",
+   "genres": [
+    "Action",
+    "Indépendant",
+    "Accès anticipé"
+   ],
+   "sortie": "18 sept. 2020",
+   "gratuit": false,
+   "sources": {
+    "joues": 87
+   },
+   "avg_viewers": 1615,
+   "avg_channels": 176,
+   "rank": 111
+  },
+  {
+   "jeu": "Enshrouded",
+   "appid": "1203620",
+   "steam": "Enshrouded",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Indépendant",
+    "RPG"
+   ],
+   "sortie": "15 oct. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 45,
+    "nouveautes": 30,
+    "joues": 84
+   },
+   "avg_viewers": 1573,
+   "avg_channels": 110,
+   "rank": 115
+  },
+  {
+   "jeu": "Destiny 2",
+   "appid": "1085660",
+   "steam": "Destiny 2",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Free-to-play"
+   ],
+   "sortie": "1 oct. 2019",
+   "gratuit": true,
+   "sources": {
+    "joues": 96
+   },
+   "avg_viewers": 1520,
+   "avg_channels": 179,
+   "rank": 113
+  },
+  {
+   "jeu": "Call of Duty",
+   "appid": "1938090",
+   "steam": "Call of Duty®",
+   "genres": [
+    "Action"
+   ],
+   "sortie": "27 oct. 2022",
+   "gratuit": false,
+   "sources": {
+    "joues": 10
+   },
+   "avg_viewers": 1473,
+   "avg_channels": 1099,
+   "rank": 72
+  },
+  {
+   "jeu": "Monster Hunter Wilds",
+   "appid": "2246340",
+   "steam": "Monster Hunter Wilds",
+   "genres": [
+    "Action",
+    "Aventure",
+    "RPG"
+   ],
+   "sortie": "27 févr. 2025",
+   "gratuit": false,
+   "sources": {
+    "ventes": 49,
+    "joues": 72
+   },
+   "avg_viewers": 1467,
+   "avg_channels": 135,
+   "rank": 118
+  },
+  {
+   "jeu": "Where Winds Meet",
+   "appid": "3564740",
+   "steam": "Where Winds Meet",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Occasionnel",
+    "Indépendant",
+    "Massivement multijoueur",
+    "Course automobile",
+    "RPG",
+    "Simulation",
+    "Stratégie",
+    "Free-to-play"
+   ],
+   "sortie": "14 nov. 2025",
+   "gratuit": true,
+   "sources": {
+    "ventes": 71,
+    "nouveautes": 42
+   },
+   "avg_viewers": 1418,
+   "avg_channels": 58,
+   "rank": 127
+  },
+  {
+   "jeu": "Aniimo",
+   "appid": "4126040",
+   "steam": "Aniimo",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Massivement multijoueur",
+    "RPG",
+    "Simulation",
+    "Stratégie",
+    "Free-to-play"
+   ],
+   "sortie": "15 sept. 2026",
+   "gratuit": true,
+   "sources": {
+    "ventes": 23,
+    "nouveautes": 20,
+    "joues": 83
+   },
+   "avg_viewers": 1363,
+   "avg_channels": 96,
+   "rank": 126
+  },
+  {
+   "jeu": "R.E.P.O.",
+   "appid": "3241660",
+   "steam": "R.E.P.O.",
+   "genres": [
+    "Action",
+    "Accès anticipé"
+   ],
+   "sortie": "26 févr. 2025",
+   "gratuit": false,
+   "sources": {
+    "joues": 35
+   },
+   "avg_viewers": 1360,
+   "avg_channels": 168,
+   "rank": 122
+  },
+  {
+   "jeu": "RimWorld",
+   "appid": "294100",
+   "steam": "RimWorld",
+   "genres": [
+    "Indépendant",
+    "Simulation",
+    "Stratégie"
+   ],
+   "sortie": "17 oct. 2018",
+   "gratuit": false,
+   "sources": {
+    "joues": 70
+   },
+   "avg_viewers": 1272,
+   "avg_channels": 36,
+   "rank": 144
+  },
+  {
+   "jeu": "Valheim",
+   "appid": "892970",
+   "steam": "Valheim",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Indépendant",
+    "RPG"
+   ],
+   "sortie": "9 sept. 2026",
+   "gratuit": false,
+   "sources": {
+    "joues": 50
+   },
+   "avg_viewers": 1208,
+   "avg_channels": 128,
+   "rank": 133
+  },
+  {
+   "jeu": "War Thunder",
+   "appid": "236390",
+   "steam": "War Thunder",
+   "genres": [
+    "Action",
+    "Massivement multijoueur",
+    "Simulation",
+    "Free-to-play"
+   ],
+   "sortie": "15 aout 2013",
+   "gratuit": true,
+   "sources": {
+    "ventes": 35,
+    "nouveautes": 25,
+    "joues": 11
+   },
+   "avg_viewers": 1180,
+   "avg_channels": 139,
+   "rank": 134
+  },
+  {
+   "jeu": "Yu-Gi-Oh! Master Duel",
+   "appid": "1449850",
+   "steam": "Yu-Gi-Oh! Master Duel",
+   "genres": [
+    "Simulation",
+    "Stratégie",
+    "Free-to-play"
+   ],
+   "sortie": "18 janv. 2022",
+   "gratuit": true,
+   "sources": {
+    "ventes": 58,
+    "nouveautes": 45,
+    "joues": 47
+   },
+   "avg_viewers": 1147,
+   "avg_channels": 42,
+   "rank": 150
+  },
+  {
+   "jeu": "Geometry Dash",
+   "appid": "322170",
+   "steam": "Geometry Dash",
+   "genres": [
+    "Action",
+    "Indépendant"
+   ],
+   "sortie": "22 déc. 2014",
+   "gratuit": false,
+   "sources": {
+    "joues": 16
+   },
+   "avg_viewers": 1118,
+   "avg_channels": 121,
+   "rank": 142
+  },
+  {
+   "jeu": "Dumpster Gang",
+   "appid": "2870790",
+   "steam": "Dumpster Gang",
+   "genres": [
+    "Action",
+    "Occasionnel",
+    "Indépendant",
+    "Simulation"
+   ],
+   "sortie": "3 déc. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 52
+   },
+   "avg_viewers": 1085,
+   "avg_channels": 37,
+   "rank": 177
+  },
+  {
+   "jeu": "Dune: Awakening",
+   "appid": "1172710",
+   "steam": "Dune: Awakening",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Massivement multijoueur",
+    "RPG"
+   ],
+   "sortie": "10 juin 2025",
+   "gratuit": false,
+   "sources": {
+    "ventes": 42,
+    "nouveautes": 47
+   },
+   "avg_viewers": 1042,
+   "avg_channels": 96,
+   "rank": 149
+  },
+  {
+   "jeu": "Hela: of Mice & Magic",
+   "appid": "3161310",
+   "steam": "Hela: of Mice & Magic",
+   "genres": [
+    "Aventure",
+    "Indépendant",
+    "Free-to-play"
+   ],
+   "sortie": "1 déc. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 32
+   },
+   "avg_viewers": 1009,
+   "avg_channels": 41,
+   "rank": 192
+  },
+  {
+   "jeu": "Battlefield 6",
+   "appid": "2807960",
+   "steam": "Battlefield™ 6",
+   "genres": [
+    "Action"
+   ],
+   "sortie": "10 oct. 2025",
+   "gratuit": false,
+   "sources": {
+    "joues": 32
+   },
+   "avg_viewers": 1004,
+   "avg_channels": 184,
+   "rank": 140
+  },
+  {
+   "jeu": "Wuthering Waves",
+   "appid": "3513350",
+   "steam": "Wuthering Waves",
+   "genres": [
+    "Action",
+    "Aventure",
+    "RPG",
+    "Free-to-play"
+   ],
+   "sortie": "28 avr. 2025",
+   "gratuit": true,
+   "sources": {
+    "joues": 91
+   },
+   "avg_viewers": 1004,
+   "avg_channels": 64,
+   "rank": 164
+  },
+  {
+   "jeu": "7 Days to Die",
+   "appid": "251570",
+   "steam": "7 Days to Die",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Indépendant",
+    "RPG",
+    "Simulation",
+    "Stratégie"
+   ],
+   "sortie": "25 juil. 2024",
+   "gratuit": false,
+   "sources": {
+    "joues": 90
+   },
+   "avg_viewers": 1003,
+   "avg_channels": 103,
+   "rank": 154
+  },
+  {
+   "jeu": "Terraria",
+   "appid": "105600",
+   "steam": "Terraria",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Indépendant",
+    "RPG"
+   ],
+   "sortie": "16 mai 2011",
+   "gratuit": false,
+   "sources": {
+    "joues": 26
+   },
+   "avg_viewers": 999,
+   "avg_channels": 56,
+   "rank": 166
+  },
+  {
+   "jeu": "SHRED A BILLION",
+   "appid": "5472080",
+   "steam": "SHRED A BILLION",
+   "genres": [
+    "Occasionnel",
+    "Indépendant",
+    "Simulation"
+   ],
+   "sortie": "24 nov. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 66
+   },
+   "avg_viewers": 996,
+   "avg_channels": 13,
+   "rank": 173
+  },
+  {
+   "jeu": "Probably Stolen",
+   "appid": "4348910",
+   "steam": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+   "genres": [
+    "Indépendant",
+    "RPG",
+    "Simulation",
+    "Stratégie"
+   ],
+   "sortie": "28 oct. 2026",
+   "gratuit": false,
+   "sources": {
+    "joues": 55
+   },
+   "avg_viewers": 987,
+   "avg_channels": 35,
+   "rank": 172
+  },
+  {
+   "jeu": "Disney Dreamlight Valley",
+   "appid": "1401590",
+   "steam": "Disney Dreamlight Valley",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Occasionnel",
+    "RPG",
+    "Simulation"
+   ],
+   "sortie": "5 déc. 2023",
+   "gratuit": false,
+   "sources": {
+    "ventes": 77
+   },
+   "avg_viewers": 981,
+   "avg_channels": 61,
+   "rank": 167
+  },
+  {
+   "jeu": "Baldur's Gate 3",
+   "appid": "1086940",
+   "steam": "Baldur's Gate 3",
+   "genres": [
+    "Aventure",
+    "RPG",
+    "Stratégie"
+   ],
+   "sortie": "3 aout 2023",
+   "gratuit": false,
+   "sources": {
+    "ventes": 81,
+    "nouveautes": 43,
+    "joues": 39
+   },
+   "avg_viewers": 962,
+   "avg_channels": 113,
+   "rank": 155
+  },
+  {
+   "jeu": "Football Manager 27",
+   "appid": "4530370",
+   "steam": "Football Manager 27",
+   "genres": [
+    "Simulation",
+    "Sport",
+    "Stratégie"
+   ],
+   "sortie": "10 nov. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 29,
+    "nouveautes": 16,
+    "joues": 66
+   },
+   "avg_viewers": 918,
+   "avg_channels": 37,
+   "rank": 175
+  },
+  {
+   "jeu": "Garry's Mod",
+   "appid": "4000",
+   "steam": "Garry's Mod",
+   "genres": [
+    "Occasionnel",
+    "Indépendant",
+    "Simulation"
+   ],
+   "sortie": "29 nov. 2006",
+   "gratuit": false,
+   "sources": {
+    "joues": 46
+   },
+   "avg_viewers": 900,
+   "avg_channels": 34,
+   "rank": 180
+  },
+  {
+   "jeu": "DARK SOULS III",
+   "appid": "374320",
+   "steam": "DARK SOULS™ III",
+   "genres": [
+    "Action"
+   ],
+   "sortie": "11 avr. 2016",
+   "gratuit": false,
+   "sources": {
+    "ventes": 99
+   },
+   "avg_viewers": 818,
+   "avg_channels": 57,
+   "rank": 188
+  },
+  {
+   "jeu": "The Sims 4",
+   "appid": "1222670",
+   "steam": "The Sims™ 4",
+   "genres": [
+    "Aventure",
+    "Occasionnel",
+    "Simulation",
+    "Free-to-play"
+   ],
+   "sortie": "18 juin 2020",
+   "gratuit": true,
+   "sources": {
+    "ventes": 91,
+    "joues": 53
+   },
+   "avg_viewers": 812,
+   "avg_channels": 62,
+   "rank": 187
+  },
+  {
+   "jeu": "ARK: Survival Ascended",
+   "appid": "2399830",
+   "steam": "ARK: Survival Ascended",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Indépendant",
+    "Massivement multijoueur",
+    "RPG",
+    "Accès anticipé"
+   ],
+   "sortie": "25 oct. 2023",
+   "gratuit": false,
+   "sources": {
+    "ventes": 57
+   },
+   "avg_viewers": 811,
+   "avg_channels": 78,
+   "rank": 182
+  },
+  {
+   "jeu": "Farming Simulator 25",
+   "appid": "2300320",
+   "steam": "Farming Simulator 25",
+   "genres": [
+    "Simulation"
+   ],
+   "sortie": "12 nov. 2024",
+   "gratuit": false,
+   "sources": {
+    "joues": 76
+   },
+   "avg_viewers": 795,
+   "avg_channels": 80,
+   "rank": 184
+  },
+  {
+   "jeu": "PEAK",
+   "appid": "3527290",
+   "steam": "PEAK",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Indépendant"
+   ],
+   "sortie": "16 juin 2025",
+   "gratuit": false,
+   "sources": {
+    "joues": 74
+   },
+   "avg_viewers": 766,
+   "avg_channels": 108,
+   "rank": 178
+  },
+  {
+   "jeu": "STAR WARS: Galactic Racer",
+   "appid": "4078430",
+   "steam": "STAR WARS: Galactic Racer™",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Course automobile",
+    "Simulation",
+    "Sport"
+   ],
+   "sortie": "6 oct. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 41,
+    "nouveautes": 32
+   },
+   "avg_viewers": 746,
+   "avg_channels": 18,
+   "rank": 215
+  },
+  {
+   "jeu": "NARAKA: BLADEPOINT",
+   "appid": "1203220",
+   "steam": "NARAKA: BLADEPOINT",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Massivement multijoueur",
+    "Free-to-play"
+   ],
+   "sortie": "11 aout 2021",
+   "gratuit": true,
+   "sources": {
+    "joues": 43
+   },
+   "avg_viewers": 745,
+   "avg_channels": 19,
+   "rank": 214
+  },
+  {
+   "jeu": "Dirt Town",
+   "appid": "5275590",
+   "steam": "Dirt Town",
+   "genres": [
+    "Indépendant",
+    "Simulation",
+    "Accès anticipé"
+   ],
+   "sortie": "4 déc. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 7,
+    "nouveautes": 12
+   },
+   "avg_viewers": 723,
+   "avg_channels": 19,
+   "rank": 231
+  },
+  {
+   "jeu": "Euro Truck Simulator 2",
+   "appid": "227300",
+   "steam": "Euro Truck Simulator 2",
+   "genres": [
+    "Indépendant",
+    "Simulation"
+   ],
+   "sortie": "12 oct. 2012",
+   "gratuit": false,
+   "sources": {
+    "ventes": 37,
+    "nouveautes": 21,
+    "joues": 27
+   },
+   "avg_viewers": 684,
+   "avg_channels": 102,
+   "rank": 195
+  },
+  {
+   "jeu": "EA SPORTS FC 26",
+   "appid": "3405690",
+   "steam": "EA SPORTS FC™ 26",
+   "genres": [
+    "Simulation",
+    "Sport"
+   ],
+   "sortie": "25 sept. 2025",
+   "gratuit": false,
+   "sources": {
+    "joues": 54
+   },
+   "avg_viewers": 670,
+   "avg_channels": 89,
+   "rank": 201
+  },
+  {
+   "jeu": "Satisfactory",
+   "appid": "526870",
+   "steam": "Satisfactory",
+   "genres": [
+    "Aventure",
+    "Indépendant",
+    "Simulation",
+    "Stratégie"
+   ],
+   "sortie": "10 sept. 2024",
+   "gratuit": false,
+   "sources": {
+    "ventes": 59
+   },
+   "avg_viewers": 659,
+   "avg_channels": 51,
+   "rank": 221
+  },
+  {
+   "jeu": "Brawlhalla",
+   "appid": "291550",
+   "steam": "Brawlhalla",
+   "genres": [
+    "Action",
+    "Indépendant",
+    "Free-to-play"
+   ],
+   "sortie": "17 oct. 2017",
+   "gratuit": true,
+   "sources": {
+    "joues": 78
+   },
+   "avg_viewers": 628,
+   "avg_channels": 54,
+   "rank": 225
+  },
+  {
+   "jeu": "Hogwarts Legacy ",
+   "appid": "990080",
+   "steam": "Hogwarts Legacy : L'Héritage de Poudlard",
+   "genres": [
+    "Action",
+    "Aventure",
+    "RPG"
+   ],
+   "sortie": "10 févr. 2023",
+   "gratuit": false,
+   "sources": {
+    "ventes": 54,
+    "nouveautes": 44
+   },
+   "avg_viewers": 616,
+   "avg_channels": 100,
+   "rank": 207
+  },
+  {
+   "jeu": "Stardew Valley",
+   "appid": "413150",
+   "steam": "Stardew Valley",
+   "genres": [
+    "Indépendant",
+    "RPG",
+    "Simulation"
+   ],
+   "sortie": "26 févr. 2016",
+   "gratuit": false,
+   "sources": {
+    "joues": 23
+   },
+   "avg_viewers": 604,
+   "avg_channels": 83,
+   "rank": 219
+  },
+  {
+   "jeu": "Le Mans Ultimate",
+   "appid": "2399420",
+   "steam": "Le Mans Ultimate",
+   "genres": [
+    "Course automobile",
+    "Simulation",
+    "Sport"
+   ],
+   "sortie": "22 juil. 2025",
+   "gratuit": false,
+   "sources": {
+    "ventes": 83
+   },
+   "avg_viewers": 600,
+   "avg_channels": 47,
+   "rank": 233
+  },
+  {
+   "jeu": "Moon Sweepers",
+   "appid": "5335510",
+   "steam": "Moon Sweepers",
+   "genres": [
+    "Action",
+    "Occasionnel",
+    "Indépendant",
+    "Simulation",
+    "Stratégie"
+   ],
+   "sortie": "23 oct. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 53,
+    "nouveautes": 36
+   },
+   "avg_viewers": 574,
+   "avg_channels": 49,
+   "rank": 240
+  },
+  {
+   "jeu": "HELLDIVERS 2",
+   "appid": "553850",
+   "steam": "HELLDIVERS™ 2",
+   "genres": [
+    "Action"
+   ],
+   "sortie": "8 févr. 2024",
+   "gratuit": false,
+   "sources": {
+    "joues": 36
+   },
+   "avg_viewers": 570,
+   "avg_channels": 96,
+   "rank": 220
+  },
+  {
+   "jeu": "eFootball",
+   "appid": "1665460",
+   "steam": "eFootball™",
+   "genres": [
+    "Simulation",
+    "Sport",
+    "Free-to-play"
+   ],
+   "sortie": "29 sept. 2021",
+   "gratuit": true,
+   "sources": {
+    "ventes": 82,
+    "joues": 52
+   },
+   "avg_viewers": 415,
+   "avg_channels": 96,
+   "rank": 254
+  },
+  {
+   "jeu": "PowerWash Simulator 2",
+   "appid": "2968420",
+   "steam": "PowerWash Simulator 2",
+   "genres": [
+    "Occasionnel",
+    "Indépendant",
+    "Simulation"
+   ],
+   "sortie": "23 oct. 2025",
+   "gratuit": false,
+   "sources": {
+    "ventes": 89
+   },
+   "avg_viewers": 408,
+   "avg_channels": 16,
+   "rank": 313
+  },
+  {
+   "jeu": "Microsoft Flight Simulator 2024",
+   "appid": "2537590",
+   "steam": "Microsoft Flight Simulator 2024",
+   "genres": [
+    "Simulation"
+   ],
+   "sortie": "19 nov. 2024",
+   "gratuit": false,
+   "sources": {
+    "ventes": 74
+   },
+   "avg_viewers": 400,
+   "avg_channels": 42,
+   "rank": 292
+  },
+  {
+   "jeu": "Umamusume: Pretty Derby",
+   "appid": "3224770",
+   "steam": "Umamusume: Pretty Derby",
+   "genres": [
+    "Simulation",
+    "Sport",
+    "Free-to-play"
+   ],
+   "sortie": "24 juin 2025",
+   "gratuit": true,
+   "sources": {
+    "joues": 97
+   },
+   "avg_viewers": 379,
+   "avg_channels": 28,
+   "rank": 315
+  },
+  {
+   "jeu": "MONOMOON",
+   "appid": "3285880",
+   "steam": "MONOMOON",
+   "genres": [
+    "Aventure",
+    "Indépendant"
+   ],
+   "sortie": "11 nov. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 92
+   },
+   "avg_viewers": 369,
+   "avg_channels": 7,
+   "rank": 341
+  },
+  {
+   "jeu": "Warhammer 40,000: Darktide",
+   "appid": "1361210",
+   "steam": "Warhammer 40,000: Darktide",
+   "genres": [
+    "Action",
+    "Aventure",
+    "RPG"
+   ],
+   "sortie": "30 nov. 2022",
+   "gratuit": false,
+   "sources": {
+    "ventes": 51
+   },
+   "avg_viewers": 360,
+   "avg_channels": 31,
+   "rank": 322
+  },
+  {
+   "jeu": "Total War: WARHAMMER III",
+   "appid": "1142710",
+   "steam": "Total War: WARHAMMER III",
+   "genres": [
+    "Action",
+    "Stratégie"
+   ],
+   "sortie": "16 févr. 2022",
+   "gratuit": false,
+   "sources": {
+    "joues": 80
+   },
+   "avg_viewers": 321,
+   "avg_channels": 19,
+   "rank": 353
+  },
+  {
+   "jeu": "Forza Horizon 6",
+   "appid": "2483190",
+   "steam": "Forza Horizon 6",
+   "genres": [
+    "Course automobile",
+    "Simulation",
+    "Sport"
+   ],
+   "sortie": "18 mai 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 67,
+    "nouveautes": 40,
+    "joues": 63
+   },
+   "avg_viewers": 316,
+   "avg_channels": 73,
+   "rank": 304
+  },
+  {
+   "jeu": "Left 4 Dead 2",
+   "appid": "550",
+   "steam": "Left 4 Dead 2",
+   "genres": [
+    "Action"
+   ],
+   "sortie": "16 nov. 2009",
+   "gratuit": false,
+   "sources": {
+    "joues": 30
+   },
+   "avg_viewers": 276,
+   "avg_channels": 33,
+   "rank": 363
+  },
+  {
+   "jeu": "Palworld",
+   "appid": "1623730",
+   "steam": "Palworld",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Indépendant",
+    "RPG"
+   ],
+   "sortie": "9 juil. 2026",
+   "gratuit": false,
+   "sources": {
+    "joues": 64
+   },
+   "avg_viewers": 247,
+   "avg_channels": 57,
+   "rank": 349
+  },
+  {
+   "jeu": "Ready or Not",
+   "appid": "1144200",
+   "steam": "Ready or Not",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Indépendant"
+   ],
+   "sortie": "13 déc. 2023",
+   "gratuit": false,
+   "sources": {
+    "ventes": 56,
+    "joues": 60
+   },
+   "avg_viewers": 240,
+   "avg_channels": 36,
+   "rank": 387
+  },
+  {
+   "jeu": "007 First Light",
+   "appid": "3768760",
+   "steam": "007 First Light",
+   "genres": [
+    "Action",
+    "Aventure"
+   ],
+   "sortie": "26 mai 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 20,
+    "nouveautes": 15
+   },
+   "avg_viewers": 206,
+   "avg_channels": 25,
+   "rank": 438
+  },
+  {
+   "jeu": "Team Fortress 2",
+   "appid": "440",
+   "steam": "Team Fortress 2",
+   "genres": [
+    "Action",
+    "Free-to-play"
+   ],
+   "sortie": "10 oct. 2007",
+   "gratuit": true,
+   "sources": {
+    "joues": 34
+   },
+   "avg_viewers": 200,
+   "avg_channels": 23,
+   "rank": 446
+  },
+  {
+   "jeu": "Brotato",
+   "appid": "1942280",
+   "steam": "Brotato",
+   "genres": [
+    "Action",
+    "Occasionnel",
+    "Indépendant",
+    "RPG"
+   ],
+   "sortie": "23 juin 2023",
+   "gratuit": false,
+   "sources": {
+    "joues": 92
+   },
+   "avg_viewers": 197,
+   "avg_channels": 7,
+   "rank": 491
+  },
+  {
+   "jeu": "BeamNG.drive",
+   "appid": "284160",
+   "steam": "BeamNG.drive",
+   "genres": [
+    "Course automobile",
+    "Simulation",
+    "Accès anticipé"
+   ],
+   "sortie": "29 mai 2015",
+   "gratuit": false,
+   "sources": {
+    "joues": 40
+   },
+   "avg_viewers": 169,
+   "avg_channels": 17,
+   "rank": 506
+  },
+  {
+   "jeu": "Jurassic World Evolution 3",
+   "appid": "2958130",
+   "steam": "Jurassic World Evolution 3",
+   "genres": [
+    "Simulation",
+    "Stratégie"
+   ],
+   "sortie": "21 oct. 2025",
+   "gratuit": false,
+   "sources": {
+    "ventes": 44
+   },
+   "avg_viewers": 153,
+   "avg_channels": 4,
+   "rank": 598
+  },
+  {
+   "jeu": "Deep Rock Galactic",
+   "appid": "548430",
+   "steam": "Deep Rock Galactic",
+   "genres": [
+    "Action"
+   ],
+   "sortie": "13 mai 2020",
+   "gratuit": false,
+   "sources": {
+    "joues": 81
+   },
+   "avg_viewers": 146,
+   "avg_channels": 26,
+   "rank": 514
+  },
+  {
+   "jeu": "Split Fiction",
+   "appid": "2001120",
+   "steam": "Split Fiction",
+   "genres": [
+    "Action",
+    "Aventure"
+   ],
+   "sortie": "6 mars 2025",
+   "gratuit": false,
+   "sources": {
+    "ventes": 21,
+    "nouveautes": 19
+   },
+   "avg_viewers": 145,
+   "avg_channels": 19,
+   "rank": 538
+  },
+  {
+   "jeu": "Bloons TD 6",
+   "appid": "960090",
+   "steam": "Bloons TD 6",
+   "genres": [
+    "Stratégie"
+   ],
+   "sortie": "17 déc. 2018",
+   "gratuit": false,
+   "sources": {
+    "joues": 51
+   },
+   "avg_viewers": 144,
+   "avg_channels": 12,
+   "rank": 570
+  },
+  {
+   "jeu": "Mount & Blade II: Bannerlord",
+   "appid": "261550",
+   "steam": "Mount & Blade II: Bannerlord",
+   "genres": [
+    "Action",
+    "Indépendant",
+    "RPG",
+    "Simulation",
+    "Stratégie"
+   ],
+   "sortie": "25 oct. 2022",
+   "gratuit": false,
+   "sources": {
+    "joues": 88
+   },
+   "avg_viewers": 140,
+   "avg_channels": 15,
+   "rank": 561
+  },
+  {
+   "jeu": "Cities: Skylines II",
+   "appid": "949230",
+   "steam": "Cities: Skylines II",
+   "genres": [
+    "Simulation"
+   ],
+   "sortie": "24 oct. 2023",
+   "gratuit": false,
+   "sources": {
+    "ventes": 62
+   },
+   "avg_viewers": 138,
+   "avg_channels": 6,
+   "rank": 627
+  },
+  {
+   "jeu": "Hearts of Iron IV",
+   "appid": "394360",
+   "steam": "Hearts of Iron IV",
+   "genres": [
+    "Simulation",
+    "Stratégie"
+   ],
+   "sortie": "6 juin 2016",
+   "gratuit": false,
+   "sources": {
+    "joues": 42
+   },
+   "avg_viewers": 138,
+   "avg_channels": 9,
+   "rank": 602
+  },
+  {
+   "jeu": "Crusader Kings III",
+   "appid": "1158310",
+   "steam": "Crusader Kings III",
+   "genres": [
+    "RPG",
+    "Simulation",
+    "Stratégie"
+   ],
+   "sortie": "1 sept. 2020",
+   "gratuit": false,
+   "sources": {
+    "joues": 98
+   },
+   "avg_viewers": 123,
+   "avg_channels": 12,
+   "rank": 624
+  },
+  {
+   "jeu": "Bodycam",
+   "appid": "2406770",
+   "steam": "Bodycam",
+   "genres": [
+    "Action",
+    "Indépendant",
+    "Massivement multijoueur",
+    "Simulation",
+    "Stratégie",
+    "Accès anticipé"
+   ],
+   "sortie": "7 juin 2024",
+   "gratuit": false,
+   "sources": {
+    "ventes": 60,
+    "nouveautes": 34
+   },
+   "avg_viewers": 121,
+   "avg_channels": 14,
+   "rank": 621
+  },
+  {
+   "jeu": "Don't Starve Together",
+   "appid": "322330",
+   "steam": "Don't Starve Together",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Indépendant",
+    "RPG",
+    "Simulation",
+    "Stratégie"
+   ],
+   "sortie": "21 avr. 2016",
+   "gratuit": false,
+   "sources": {
+    "joues": 37
+   },
+   "avg_viewers": 119,
+   "avg_channels": 17,
+   "rank": 609
+  },
+  {
+   "jeu": "Assetto Corsa",
+   "appid": "244210",
+   "steam": "Assetto Corsa",
+   "genres": [
+    "Indépendant",
+    "Course automobile",
+    "Simulation",
+    "Sport"
+   ],
+   "sortie": "19 déc. 2014",
+   "gratuit": false,
+   "sources": {
+    "joues": 82
+   },
+   "avg_viewers": 111,
+   "avg_channels": 22,
+   "rank": 604
+  },
+  {
+   "jeu": "PRAGMATA",
+   "appid": "3357650",
+   "steam": "PRAGMATA",
+   "genres": [
+    "Action",
+    "Aventure"
+   ],
+   "sortie": "16 avr. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 47
+   },
+   "avg_viewers": 101,
+   "avg_channels": 14,
+   "rank": 669
+  },
+  {
+   "jeu": "Red Dead Redemption",
+   "appid": "2668510",
+   "steam": "Red Dead Redemption",
+   "genres": [
+    "Action"
+   ],
+   "sortie": "29 oct. 2024",
+   "gratuit": false,
+   "sources": {
+    "ventes": 72
+   },
+   "avg_viewers": 90,
+   "avg_channels": 14,
+   "rank": 698
+  },
+  {
+   "jeu": "Limbus Company",
+   "appid": "1973530",
+   "steam": "Limbus Company",
+   "genres": [
+    "Free-to-play"
+   ],
+   "sortie": "26 févr. 2023",
+   "gratuit": true,
+   "sources": {
+    "joues": 19
+   },
+   "avg_viewers": 86,
+   "avg_channels": 11,
+   "rank": 728
+  },
+  {
+   "jeu": "It Takes Two",
+   "appid": "1426210",
+   "steam": "It Takes Two",
+   "genres": [
+    "Action",
+    "Aventure"
+   ],
+   "sortie": "25 mars 2021",
+   "gratuit": false,
+   "sources": {
+    "joues": 59
+   },
+   "avg_viewers": 85,
+   "avg_channels": 16,
+   "rank": 701
+  },
+  {
+   "jeu": "Stellaris",
+   "appid": "281990",
+   "steam": "Stellaris",
+   "genres": [
+    "Simulation",
+    "Stratégie"
+   ],
+   "sortie": "9 mai 2016",
+   "gratuit": false,
+   "sources": {
+    "ventes": 87
+   },
+   "avg_viewers": 75,
+   "avg_channels": 8,
+   "rank": 813
+  },
+  {
+   "jeu": "METAL GEAR SOLID",
+   "appid": "3859630",
+   "steam": "METAL GEAR SOLID: MASTER COLLECTION Vol.2",
+   "genres": [
+    "Action",
+    "Aventure"
+   ],
+   "sortie": "27 aout 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 93
+   },
+   "avg_viewers": 73,
+   "avg_channels": 3,
+   "rank": 927
+  },
+  {
+   "jeu": "Fantasy Blacksmith Simulator",
+   "appid": "4461460",
+   "steam": "Fantasy Blacksmith Simulator",
+   "genres": [
+    "Occasionnel",
+    "Indépendant",
+    "Simulation"
+   ],
+   "sortie": "3 déc. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 68
+   },
+   "avg_viewers": 62,
+   "avg_channels": 6,
+   "rank": 1404
+  },
+  {
+   "jeu": "Dressmaker",
+   "appid": "4019220",
+   "steam": "Dressmaker",
+   "genres": [
+    "Occasionnel",
+    "Simulation"
+   ],
+   "sortie": "21 sept. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 75,
+    "joues": 71
+   },
+   "avg_viewers": 59,
+   "avg_channels": 3,
+   "rank": 1108
+  },
+  {
+   "jeu": "DRAGON QUEST MONSTERS ",
+   "appid": "3681610",
+   "steam": "DRAGON QUEST MONSTERS : Le royaume de Boisflétri",
+   "genres": [
+    "Action",
+    "Aventure",
+    "RPG"
+   ],
+   "sortie": "3 déc. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 61
+   },
+   "avg_viewers": 38,
+   "avg_channels": 1,
+   "rank": 5170
+  },
+  {
+   "jeu": "SILENT HILL 2",
+   "appid": "2124490",
+   "steam": "SILENT HILL 2",
+   "genres": [
+    "Action",
+    "Aventure"
+   ],
+   "sortie": "7 oct. 2024",
+   "gratuit": false,
+   "sources": {
+    "ventes": 100
+   },
+   "avg_viewers": 38,
+   "avg_channels": 7,
+   "rank": 1152
+  },
+  {
+   "jeu": "The Regreening",
+   "appid": "3419080",
+   "steam": "The Regreening",
+   "genres": [
+    "Occasionnel",
+    "Indépendant",
+    "Simulation"
+   ],
+   "sortie": "5 déc. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 73
+   },
+   "avg_viewers": 31,
+   "avg_channels": 2,
+   "rank": 2131
+  },
+  {
+   "jeu": "Delta Force",
+   "appid": "2507950",
+   "steam": "Delta Force",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Massivement multijoueur",
+    "Free-to-play"
+   ],
+   "sortie": "4 déc. 2024",
+   "gratuit": true,
+   "sources": {
+    "joues": 33
+   },
+   "avg_viewers": 27,
+   "avg_channels": 2,
+   "rank": 1725
+  },
+  {
+   "jeu": "HUNGER",
+   "appid": "1752080",
+   "steam": "HUNGER",
+   "genres": [
+    "Action",
+    "RPG",
+    "Accès anticipé"
+   ],
+   "sortie": "3 déc. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 17,
+    "nouveautes": 22
+   },
+   "avg_viewers": 24,
+   "avg_channels": 2,
+   "rank": 2429
+  },
+  {
+   "jeu": "Esoteric Ebb",
+   "appid": "2057760",
+   "steam": "Esoteric Ebb",
+   "genres": [
+    "Indépendant",
+    "RPG"
+   ],
+   "sortie": "3 mars 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 79
+   },
+   "avg_viewers": 15,
+   "avg_channels": 2,
+   "rank": 2511
+  },
+  {
+   "jeu": "TBH: Task Bar Hero",
+   "appid": "3678970",
+   "steam": "TBH: Task Bar Hero",
+   "genres": [
+    "Occasionnel",
+    "Indépendant",
+    "RPG",
+    "Free-to-play"
+   ],
+   "sortie": "27 mai 2026",
+   "gratuit": true,
+   "sources": {
+    "joues": 89
+   },
+   "avg_viewers": 11,
+   "avg_channels": 2,
+   "rank": 2593
+  },
+  {
+   "jeu": "Dispatch",
+   "appid": "2592160",
+   "steam": "Dispatch",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Occasionnel",
+    "Indépendant",
+    "Stratégie"
+   ],
+   "sortie": "22 oct. 2025",
+   "gratuit": false,
+   "sources": {
+    "ventes": 95
+   },
+   "avg_viewers": 6,
+   "avg_channels": 2,
+   "rank": 3772
+  },
+  {
+   "jeu": "Jibbers",
+   "appid": "4314170",
+   "steam": "Jibbers",
+   "genres": [
+    "Indépendant",
+    "Simulation",
+    "Sport"
+   ],
+   "sortie": "6 déc. 2026",
+   "gratuit": false,
+   "sources": {
+    "ventes": 13
+   },
+   "avg_viewers": 5,
+   "avg_channels": 2,
+   "rank": 4308
+  },
+  {
+   "jeu": "Aimlabs",
+   "appid": "714010",
+   "steam": "Aimlabs",
+   "genres": [
+    "Action",
+    "Aventure",
+    "Occasionnel",
+    "Indépendant",
+    "Simulation",
+    "Free-to-play"
+   ],
+   "sortie": "16 juin 2023",
+   "gratuit": true,
+   "sources": {
+    "joues": 95
+   },
+   "avg_viewers": 5,
+   "avg_channels": 2,
+   "rank": 3338
+  },
+  {
+   "jeu": "Bongo Cat",
+   "appid": "3419430",
+   "steam": "Bongo Cat",
+   "genres": [
+    "Occasionnel",
+    "Indépendant",
+    "Massivement multijoueur",
+    "Simulation",
+    "Free-to-play"
+   ],
+   "sortie": "5 mars 2025",
+   "gratuit": true,
+   "sources": {
+    "joues": 61
+   },
+   "avg_viewers": 3,
+   "avg_channels": 1,
+   "rank": 8820
+  },
+  {
+   "jeu": "Overwatch",
+   "appid": "2357570",
+   "steam": "Overwatch®",
+   "genres": [
+    "Action",
+    "Free-to-play"
+   ],
+   "sortie": "10 aout 2023",
+   "gratuit": true,
+   "sources": {
+    "ventes": 94,
+    "joues": 18
+   },
+   "avg_viewers": 2,
+   "avg_channels": 2,
+   "rank": 3596
+  },
+  {
+   "jeu": "The Binding of Isaac: Rebirth",
+   "appid": "250900",
+   "steam": "The Binding of Isaac: Rebirth",
+   "genres": [
+    "Action"
+   ],
+   "sortie": "4 nov. 2014",
+   "gratuit": false,
+   "sources": {
+    "joues": 25
+   },
+   "avg_viewers": 1,
+   "avg_channels": 1,
+   "rank": 27241
+  }
+ ]
+}
