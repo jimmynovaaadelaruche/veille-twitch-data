@@ -222,11 +222,7 @@ window.vjDessinerVisuel = (avecImages) => {
   ru.forEach((row, r) => [...row].forEach((v, k) => { if (v === '.') return; x.fillStyle = v === 'a' ? P.acc : P.fond; x.fillRect(22 + k * 6, by + 10 + r * 6, 6, 6); }));
   x.fillStyle = P.acc; x.fillRect(70, by, 104, bh + 8);
   x.font = '700 24px ' + F; x.fillStyle = P.fond; x.fillText('ruche', 84, by + 34);
-  let bx = 196;
-  liste.filter((j) => j.l.length).forEach((j, i) => {
-    const t = i + ':' + j.abr + (i === 0 ? '*' : '');
-    x.font = (i === 0 ? '700' : '400') + ' 22px ' + F; x.fillStyle = i === 0 ? P.txt : P.dim; x.fillText(t, bx, by + 33); bx += x.measureText(t).width + 22;
-  });
+  // Pas d'onglets de jours dans la barre : seulement la ruche, « ruche » et le lien de la chaîne.
   x.font = '700 22px ' + F; const lien = 'twitch.tv/jimmynovaaa'; const lw = x.measureText(lien).width + 36;
   x.fillStyle = P.rose; x.fillRect(W - lw, by, lw, bh + 8); x.fillStyle = P.fond; x.fillText(lien, W - lw + 18, by + 34);
 
