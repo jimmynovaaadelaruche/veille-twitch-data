@@ -228,10 +228,17 @@ def tendances():
                 n, s = n2, s2
         if not s or "erreur" in s:
             continue
-        rows.append({"jeu": n, "appid": appid, "steam": j["titre"], "genres": j["genres"], "sortie": j["sortie"],
-                     "gratuit": j["gratuit"], "sources": j["sources"], **s})
+        src = j["sources"]
+        noms = {"ventes": "ventes", "joues": "plus joués", "nouveautes": "nouveautés"}
+        rows.append({"jeu": n, "appid": appid, "avg_viewers": s["avg_viewers"], "avg_channels": s["avg_channels"],
+                     "rang_twitch": s["rank"], "gratuit": bool(j["gratuit"]), "sortie": j["sortie"],
+                     "genres": ", ".join(g for g in j["genres"] if g not in ("Indépendant", "Free-to-play"))[:60],
+                     "sources": ", ".join(f"{noms[k]} #{v}" for k, v in sorted(src.items(), key=lambda kv: kv[1])),
+                     "rang_ventes": src.get("ventes"), "releve": dt.date.today().isoformat()})
     rows.sort(key=lambda r: -(r["avg_viewers"] or 0))
-    out = {"date": dt.date.today().isoformat(), "rows": rows}
+    out = {"rows": rows, "meta": [
+        {"label": "Source", "value": "Steam (meilleures ventes, nouveautés populaires, jeux les plus joués) et API publique TwitchTracker (moyennes 30 jours), collecte GitHub Actions"},
+        {"label": "Relevé", "value": dt.date.today().isoformat()}]}
     Path(DATA / "tendances.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print(len(rows), "jeux avec stats Twitch")
 
